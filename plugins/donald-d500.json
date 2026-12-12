@@ -1,0 +1,52 @@
+{
+  "id": "donald-d500",
+  "name": "Donald D500",
+  "developer": "Michi71",
+  "description": "Linear arithmetic synthesizer combining sampled attacks and synthesized waveforms with ring modulation, layered or split tones and built-in effects.",
+  "repo": "https://github.com/Michi71/Donald_D500",
+  "license": "AGPL-3.0-or-later",
+  "kind": "instrument",
+  "tags": [
+    "synth",
+    "pcm",
+    "linear arithmetic"
+  ],
+  "notes": "The macOS build is unsigned and may require approval in System Settings > Privacy & Security.",
+  "provides": [
+    {
+      "format": "VST3",
+      "name": "Donald D500"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.6.2",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/Michi71/Donald_D500/releases/download/v0.6.2/DonaldD500-0.6.2-Linux.zip",
+          "sha256": "96c4673c0c1fadf8bbc64065054099a0b0095c9f5490b66f58cfed592e3c9b42",
+          "size": 33851054,
+          "bundles": [
+            "VST3/Donald D500.vst3"
+          ]
+        },
+        "macos-universal": {
+          "url": "https://github.com/Michi71/Donald_D500/releases/download/v0.6.2/DonaldD500-0.6.2-macOS.zip",
+          "sha256": "d427e14e3e73217e724e5a4ecd23cae36f8d83d1694c0a361a74037ecb2881da",
+          "size": 86477729,
+          "bundles": [
+            "VST3/Donald D500.vst3"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/Michi71/Donald_D500/releases/download/v0.6.2/DonaldD500-0.6.2-Windows.zip",
+          "sha256": "88e3c2e39896852b839ecc6852011b95a4a35a39c0734037ab0d8bb2be29526f",
+          "size": 22078664,
+          "bundles": [
+            "VST3/Donald D500.vst3"
+          ]
+        }
+      }
+    }
+  ]
+}
