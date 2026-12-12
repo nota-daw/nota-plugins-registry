@@ -1,0 +1,94 @@
+{
+  "id": "openrb-338",
+  "name": "OpenRB-338",
+  "developer": "OpenRB-338",
+  "description": "ReBirth RB-338 recreation with two 303 bass synths, 808 and 909 drum machines, a pattern sequencer and four separate effects.",
+  "homepage": "https://pingw33n.github.io/OpenRB-338/",
+  "repo": "https://github.com/pingw33n/OpenRB-338",
+  "license": "GPL-3.0-only",
+  "kind": "bundle",
+  "tags": [
+    "synth",
+    "drums",
+    "sequencer",
+    "acid"
+  ],
+  "notes": "The GPL covers the code. The built-in Standard.rbm contains original ReBirth samples and panel artwork by Propellerhead.",
+  "provides": [
+    {
+      "format": "VST3",
+      "name": "OpenRB-338"
+    },
+    {
+      "format": "VST3",
+      "name": "OpenRB-338 PCF"
+    },
+    {
+      "format": "VST3",
+      "name": "OpenRB-338 Distortion"
+    },
+    {
+      "format": "VST3",
+      "name": "OpenRB-338 Delay"
+    },
+    {
+      "format": "VST3",
+      "name": "OpenRB-338 Compressor"
+    }
+  ],
+  "versions": [
+    {
+      "version": "2026.1204.1105",
+      "assets": {
+        "linux-arm64": {
+          "url": "https://github.com/pingw33n/OpenRB-338/releases/download/v2026.1204.1105/OpenRB-338-2026.1204.1105-aarch64-unknown-linux-gnu.tar.gz",
+          "sha256": "91bff3012a30d36c42cc532941a8f739b83363d8808157c1c16d298c770c20d0",
+          "size": 30613577,
+          "bundles": [
+            "OpenRB-338-2026.1204.1105-aarch64-unknown-linux-gnu/plugins/OpenRB-338.vst3"
+          ]
+        },
+        "linux-x64": {
+          "url": "https://github.com/pingw33n/OpenRB-338/releases/download/v2026.1204.1105/OpenRB-338-2026.1204.1105-x86_64-unknown-linux-gnu.tar.gz",
+          "sha256": "ff6b1433758d4c05e974b00940112a65eee6f5b3b130e1b83c91d2089c5aa0cd",
+          "size": 32238549,
+          "bundles": [
+            "OpenRB-338-2026.1204.1105-x86_64-unknown-linux-gnu/plugins/OpenRB-338.vst3"
+          ]
+        },
+        "macos-arm64": {
+          "url": "https://github.com/pingw33n/OpenRB-338/releases/download/v2026.1204.1105/OpenRB-338-2026.1204.1105-aarch64-apple-darwin.tar.gz",
+          "sha256": "5d34d4abd8787a76e0b1e8ca1f64248720fbaf1c93135179671df26881f3287d",
+          "size": 27088710,
+          "bundles": [
+            "OpenRB-338-2026.1204.1105-aarch64-apple-darwin/plugins/OpenRB-338.vst3"
+          ]
+        },
+        "macos-x64": {
+          "url": "https://github.com/pingw33n/OpenRB-338/releases/download/v2026.1204.1105/OpenRB-338-2026.1204.1105-x86_64-apple-darwin.tar.gz",
+          "sha256": "3b1a1e09539f37a9cfa9ff47ac50a6391e7a9f331430866c9b21116f269e7d45",
+          "size": 28415382,
+          "bundles": [
+            "OpenRB-338-2026.1204.1105-x86_64-apple-darwin/plugins/OpenRB-338.vst3"
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/pingw33n/OpenRB-338/releases/download/v2026.1204.1105/OpenRB-338-2026.1204.1105-aarch64-pc-windows-msvc.zip",
+          "sha256": "3f82342842966aeda96b93e6df3efd4a06f08a429e5c06bca7b378af2dba43fa",
+          "size": 27988224,
+          "bundles": [
+            "OpenRB-338-2026.1204.1105-aarch64-pc-windows-msvc/OpenRB-338.vst3"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/pingw33n/OpenRB-338/releases/download/v2026.1204.1105/OpenRB-338-2026.1204.1105-x86_64-pc-windows-msvc.zip",
+          "sha256": "86da4a78ad3f228c5ef00d1872f116611cff5c53144821c718d438f67f839938",
+          "size": 29481894,
+          "bundles": [
+            "OpenRB-338-2026.1204.1105-x86_64-pc-windows-msvc/OpenRB-338.vst3"
+          ]
+        }
+      }
+    }
+  ]
+}
