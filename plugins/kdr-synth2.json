@@ -1,0 +1,51 @@
+{
+  "id": "kdr-synth2",
+  "name": "kdr Synth2",
+  "developer": "klknn",
+  "description": "Virtual analog synthesizer with oscillator sync, FM, ring modulation and built-in effects.",
+  "repo": "https://github.com/klknn/kdr",
+  "assetPattern": "*-synth2.zip",
+  "license": "BSL-1.0",
+  "kind": "instrument",
+  "tags": [
+    "synth",
+    "analog"
+  ],
+  "provides": [
+    {
+      "format": "VST3",
+      "name": "kdr-synth2"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.9.0",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/klknn/kdr/releases/download/v1.9.0/ubuntu-latest-synth2.zip",
+          "sha256": "c94ed922534d6c57d419c590bc0f72802986833fe4212457d36b7500994f8d04",
+          "size": 6389836,
+          "bundles": [
+            "builds/Linux-64b-VST3/kdr kdr-synth2.vst3"
+          ]
+        },
+        "macos-x64": {
+          "url": "https://github.com/klknn/kdr/releases/download/v1.9.0/macOS-latest-synth2.zip",
+          "sha256": "f3999d58f46f5cb65437ee908d5e681baa6d66b511fc4ab720c7e9514aba6e00",
+          "size": 5776021,
+          "bundles": [
+            "builds/macOS-64b-VST3/kdr kdr-synth2.vst3"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/klknn/kdr/releases/download/v1.9.0/windows-latest-synth2.zip",
+          "sha256": "fc67b7e4ea3d671b2b4c3a17613f9f4ea2385ab380e92b068976d50ce5609318",
+          "size": 3922030,
+          "bundles": [
+            "builds/Windows-64b-VST3/kdr kdr-synth2-64.vst3"
+          ]
+        }
+      }
+    }
+  ]
+}

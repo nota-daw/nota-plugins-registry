@@ -84,8 +84,17 @@ sentence case, with no format lists and no "free!". Repos that were checked and 
 **No duplicates.** One plugin has one manifest. `add.py` updates the existing manifest when the repo is already
 listed, as `repo` or as `releases`, also under its old name after a rename or transfer. It skips a fork of a listed
 repo, and a repo whose scanned VST3 names another manifest already provides (a mirror, or a second implementation
-under the same name), since Nota offers to install a missing plugin by that name. `validate` fails on a repo or a
-VST3 name listed twice.
+under the same name), since Nota offers to install a missing plugin by that name. VST3 names must stay unique.
+
+**Several plugins in one repository.** When a release ships separate archives for each plugin,
+create one manifest per plugin. Give every manifest sharing that repository a distinct
+`assetPattern`, a case-sensitive filename glob such as `"*-envtool.zip"`. Each current archive
+must match exactly its own manifest. The pattern is only used by registry tools and is omitted
+from the published index. Set `provides` from the scanner when creating a manifest and check it
+on updates. The updater preserves those names because bundle filenames can differ.
+
+Update one entry with `python3 scripts/add.py klknn/kdr --id kdr-envtool`. Omitting the ID
+skips a shared repository. If filenames change, update the pattern and assets together.
 
 **From Open Audio Stack.** `import_oas.py` lists the GitHub repos in the
 [Open Audio Stack registry](https://github.com/open-audio-stack/open-audio-stack-registry) that are not here yet,

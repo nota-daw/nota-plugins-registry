@@ -1,0 +1,51 @@
+{
+  "id": "kdr-stutter",
+  "name": "kdr Stutter",
+  "developer": "klknn",
+  "description": "Rhythmic buffer slicing and stutter effects with MIDI and automatic triggering.",
+  "repo": "https://github.com/klknn/kdr",
+  "assetPattern": "*-stutter.zip",
+  "license": "BSL-1.0",
+  "kind": "effect",
+  "tags": [
+    "glitch",
+    "modulation"
+  ],
+  "provides": [
+    {
+      "format": "VST3",
+      "name": "kdr-stutter"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.9.0",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/klknn/kdr/releases/download/v1.9.0/ubuntu-latest-stutter.zip",
+          "sha256": "289cf7c504db758ef5b359cb599ff1c64969360bc70946b54d54e78383f3f3c5",
+          "size": 6410186,
+          "bundles": [
+            "builds/Linux-64b-VST3/kdr kdr-stutter.vst3"
+          ]
+        },
+        "macos-x64": {
+          "url": "https://github.com/klknn/kdr/releases/download/v1.9.0/macOS-latest-stutter.zip",
+          "sha256": "8a666d74aa45537a0b9b93e4116eee2ba0417548c4d13c559ae7748ce17039ae",
+          "size": 5793371,
+          "bundles": [
+            "builds/macOS-64b-VST3/kdr kdr-stutter.vst3"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/klknn/kdr/releases/download/v1.9.0/windows-latest-stutter.zip",
+          "sha256": "1342f2f6eb9f35279afccfb41240e61563fbdea30b243461017f83412a448c0b",
+          "size": 3932981,
+          "bundles": [
+            "builds/Windows-64b-VST3/kdr kdr-stutter-64.vst3"
+          ]
+        }
+      }
+    }
+  ]
+}

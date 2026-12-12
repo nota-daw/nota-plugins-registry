@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import fnmatch
 import hashlib
 import json
 import os
@@ -73,7 +74,7 @@ def repo_key(url_or_slug: str) -> str:
 
 
 def manifest_keys(m: dict) -> tuple[set[str], set[tuple[str, str]]]:
-    """What makes two manifests the same plugin: the repos (source and binaries) and
+    """The repos (source and binaries) and
     the scanned plugin names, which Nota uses to offer installing a missing plugin."""
     repos = {repo_key(m.get("repo", ""))}
     if m.get("releases"):
@@ -83,7 +84,7 @@ def manifest_keys(m: dict) -> tuple[set[str], set[tuple[str, str]]]:
 
 
 def owners() -> tuple[dict[str, str], dict[tuple[str, str], str]]:
-    """repo key -> id and (format, plugin name) -> id over every manifest."""
+    """repo key -> first listed id and (format, plugin name) -> id over every manifest."""
     by_repo: dict[str, str] = {}
     by_name: dict[tuple[str, str], str] = {}
     for _, m in load_manifests():
@@ -145,8 +146,12 @@ def validate_manifest(path: Path, m: dict) -> list[str]:
         err("tags must be a list of strings")
     if len(m.get("notes", "")) > 200:
         err("notes must be at most 200 characters")
+    pattern = m.get("assetPattern")
+    if "assetPattern" in m and (not isinstance(pattern, str) or not pattern.strip() or "/" in pattern):
+        err("assetPattern must be a non-empty filename glob")
+        pattern = None
     unknown = set(m) - {"id", "name", "developer", "description", "homepage", "repo", "releases",
-                        "license", "kind", "tags", "notes", "provides", "versions"}
+                        "license", "kind", "tags", "notes", "provides", "versions", "assetPattern"}
     if unknown:
         err(f"unknown field(s) {sorted(unknown)}")
 
@@ -177,6 +182,8 @@ def validate_manifest(path: Path, m: dict) -> list[str]:
                 err(f"{where}: unknown platform (use one of {sorted(PLATFORMS)})")
             if not URL_RE.match(a.get("url", "")):
                 err(f"{where}: url must be a GitHub release download URL")
+            elif pattern and v is versions[0] and not fnmatch.fnmatchcase(a["url"].rsplit("/", 1)[-1], pattern):
+                err(f"{where}: filename does not match assetPattern {pattern}")
             if not SHA_RE.match(a.get("sha256", "")):
                 err(f"{where}: sha256 must be 64 lowercase hex chars")
             if not isinstance(a.get("size"), int) or a["size"] <= 0:
@@ -205,11 +212,33 @@ def _unsafe(rel: str) -> bool:
     return rel.startswith(("/", "\\")) or ".." in Path(rel).parts or ":" in rel
 
 
+def matching_ids(filename: str, manifests: list[dict]) -> list[str]:
+    return [m["id"] for m in manifests if fnmatch.fnmatchcase(filename, m["assetPattern"])]
+
+
+def shared_repo_errors(repo: str, manifests: list[dict]) -> list[str]:
+    """Each current archive must select exactly one plugin in a shared repo."""
+    if len(manifests) < 2:
+        return []
+    if not all(isinstance(m.get("assetPattern"), str) and m["assetPattern"] for m in manifests):
+        return [f"repo {repo} is shared: every manifest needs an assetPattern"]
+    errors = []
+    for m in manifests:
+        if not m.get("versions"):
+            continue
+        for asset in (m["versions"][0].get("assets") or {}).values():
+            filename = asset.get("url", "").rsplit("/", 1)[-1]
+            matches = matching_ids(filename, manifests)
+            if matches != [m["id"]]:
+                errors.append(f"{repo}: {filename} must match only {m['id']}, matched {matches}")
+    return errors
+
+
 def cmd_validate(_args) -> int:
     manifests = load_manifests()
     errs: list[str] = []
     ids = set()
-    by_repo: dict[str, str] = {}
+    by_repo: dict[str, list[dict]] = {}
     by_name: dict[tuple[str, str], str] = {}
     for path, m in manifests:
         errs += validate_manifest(path, m)
@@ -218,11 +247,12 @@ def cmd_validate(_args) -> int:
         ids.add(m.get("id"))
         repos, names = manifest_keys(m)
         for r in sorted(repos):
-            if by_repo.setdefault(r, m.get("id")) != m.get("id"):
-                errs.append(f"{path.name}: repo {r} is already listed by {by_repo[r]}")
+            by_repo.setdefault(r, []).append(m)
         for n in sorted(names):
             if by_name.setdefault(n, m.get("id")) != m.get("id"):
                 errs.append(f"{path.name}: {n[0]} '{n[1]}' is already provided by {by_name[n]}")
+    for repo, group in by_repo.items():
+        errs += shared_repo_errors(repo, group)
     for e in errs:
         print("error:", e)
     print(f"{len(manifests)} manifest(s), {len(errs)} error(s)")
@@ -233,6 +263,8 @@ def cmd_build(args) -> int:
     if cmd_validate(args):
         return 1
     plugins = [m for _, m in load_manifests()]
+    for plugin in plugins:
+        plugin.pop("assetPattern", None)  # Only the registry tooling needs the selector.
     plugins.sort(key=lambda m: m["name"].lower())
     index = {
         "schema": SCHEMA_VERSION,

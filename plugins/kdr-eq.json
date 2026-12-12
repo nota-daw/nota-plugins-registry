@@ -1,0 +1,50 @@
+{
+  "id": "kdr-eq",
+  "name": "kdr EQ",
+  "developer": "klknn",
+  "description": "Equalizer for shaping the frequency balance of a track.",
+  "repo": "https://github.com/klknn/kdr",
+  "assetPattern": "*-eq.zip",
+  "license": "BSL-1.0",
+  "kind": "effect",
+  "tags": [
+    "eq"
+  ],
+  "provides": [
+    {
+      "format": "VST3",
+      "name": "kdr-eq"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.9.0",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/klknn/kdr/releases/download/v1.9.0/ubuntu-latest-eq.zip",
+          "sha256": "1bf56febde12bc57ce8fa6f7a9da7c4a1a3e407800eebb49d0b196a971a5178c",
+          "size": 6414594,
+          "bundles": [
+            "builds/Linux-64b-VST3/kdr kdr-eq.vst3"
+          ]
+        },
+        "macos-x64": {
+          "url": "https://github.com/klknn/kdr/releases/download/v1.9.0/macOS-latest-eq.zip",
+          "sha256": "4066813117189c7a18502413680e8f20e039f22f9d7e03a7aa83494c3980f795",
+          "size": 5789148,
+          "bundles": [
+            "builds/macOS-64b-VST3/kdr kdr-eq.vst3"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/klknn/kdr/releases/download/v1.9.0/windows-latest-eq.zip",
+          "sha256": "7adbe7522c0b415597a0b7f975e613f2b99e79508c0df9b82b1674815825541d",
+          "size": 3928936,
+          "bundles": [
+            "builds/Windows-64b-VST3/kdr kdr-eq-64.vst3"
+          ]
+        }
+      }
+    }
+  ]
+}

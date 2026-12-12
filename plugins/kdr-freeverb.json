@@ -1,0 +1,50 @@
+{
+  "id": "kdr-freeverb",
+  "name": "kdr Freeverb",
+  "developer": "klknn",
+  "description": "Algorithmic reverb based on Freeverb.",
+  "repo": "https://github.com/klknn/kdr",
+  "assetPattern": "*-freeverb.zip",
+  "license": "BSL-1.0",
+  "kind": "effect",
+  "tags": [
+    "reverb"
+  ],
+  "provides": [
+    {
+      "format": "VST3",
+      "name": "kdr-freeverb"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.9.0",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/klknn/kdr/releases/download/v1.9.0/ubuntu-latest-freeverb.zip",
+          "sha256": "68f7efff08871da41b0f586b9bea9e2f69ff7905abc995600f1f14f18325f851",
+          "size": 6396451,
+          "bundles": [
+            "builds/Linux-64b-VST3/kdr kdr-freeverb.vst3"
+          ]
+        },
+        "macos-x64": {
+          "url": "https://github.com/klknn/kdr/releases/download/v1.9.0/macOS-latest-freeverb.zip",
+          "sha256": "8ace1f0f4537bd1a4fc5efa7d9f311fd1fd0c9fe20e7274213abe89f22b4ad54",
+          "size": 5780378,
+          "bundles": [
+            "builds/macOS-64b-VST3/kdr kdr-freeverb.vst3"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/klknn/kdr/releases/download/v1.9.0/windows-latest-freeverb.zip",
+          "sha256": "6e646426ba03a9610849ad2eee7d32765a665fedc6e8b28588d4ae971717ef21",
+          "size": 3926251,
+          "bundles": [
+            "builds/Windows-64b-VST3/kdr kdr-freeverb-64.vst3"
+          ]
+        }
+      }
+    }
+  ]
+}

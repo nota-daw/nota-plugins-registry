@@ -1,0 +1,51 @@
+{
+  "id": "kdr-synth2p1",
+  "name": "kdr Synth2p1",
+  "developer": "klknn",
+  "description": "Synth2 with a tabbed interface, live waveform displays and switchable themes.",
+  "repo": "https://github.com/klknn/kdr",
+  "assetPattern": "*-synth2p1.zip",
+  "license": "BSL-1.0",
+  "kind": "instrument",
+  "tags": [
+    "synth",
+    "analog"
+  ],
+  "provides": [
+    {
+      "format": "VST3",
+      "name": "kdr-synth2p1"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.9.0",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/klknn/kdr/releases/download/v1.9.0/ubuntu-latest-synth2p1.zip",
+          "sha256": "17c9ab5e086980d7b0e0549a59490018b20911cbadd1a502e6185b7308f829a9",
+          "size": 6395442,
+          "bundles": [
+            "builds/Linux-64b-VST3/kdr kdr-synth2p1.vst3"
+          ]
+        },
+        "macos-x64": {
+          "url": "https://github.com/klknn/kdr/releases/download/v1.9.0/macOS-latest-synth2p1.zip",
+          "sha256": "29dc0998503e206006b3b14018b89ef5a5b41ff7f1b0714767eb9629d38fd9c7",
+          "size": 5779200,
+          "bundles": [
+            "builds/macOS-64b-VST3/kdr kdr-synth2p1.vst3"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/klknn/kdr/releases/download/v1.9.0/windows-latest-synth2p1.zip",
+          "sha256": "6791b4dce43f3383255517280ab38bcefe361f910c5af9b09deec2ed0e77bcc2",
+          "size": 3924840,
+          "bundles": [
+            "builds/Windows-64b-VST3/kdr kdr-synth2p1-64.vst3"
+          ]
+        }
+      }
+    }
+  ]
+}

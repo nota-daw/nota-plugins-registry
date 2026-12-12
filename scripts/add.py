@@ -351,6 +351,26 @@ def slug(name: str) -> str:
     return s[:50] or "plugin"
 
 
+def release_assets(rel: dict, repos: set[str], pid: str | None) -> list[dict]:
+    """Never guess which plugin a shared release should update."""
+    group = [m for _, m in reg.load_manifests() if reg.manifest_keys(m)[0] & repos]
+    if not any("assetPattern" in m for m in group) and len(group) < 2:
+        return rel["assets"]
+    if not all(m.get("assetPattern") for m in group):
+        raise Skip("every plugin in a shared repository needs an assetPattern")
+    ids = [m["id"] for m in group]
+    if pid not in ids:
+        raise Skip("select a plugin with --id: " + ", ".join(ids))
+    selected = []
+    for asset in rel["assets"]:
+        matches = reg.matching_ids(asset["name"], group)
+        if len(matches) > 1:
+            raise Skip(f"ambiguous asset {asset['name']}: {matches}")
+        if matches == [pid]:
+            selected.append(asset)
+    return selected
+
+
 def add_repo(repo: str, tag: str | None, worker: str, max_size: int, id_override: str | None) -> dict:
     meta = gh(f"repos/{repo}")
     asked, repo = repo, meta["full_name"]
@@ -368,7 +388,7 @@ def add_repo(repo: str, tag: str | None, worker: str, max_size: int, id_override
     # Candidate assets per OS, best first.
     by_os: dict[str, list[dict]] = {}
     too_big = []
-    for a in rel["assets"]:
+    for a in release_assets(rel, {reg.repo_key(asked), reg.repo_key(repo)}, id_override):
         os_ = asset_os(a["name"])
         rank = asset_rank(a["name"])
         if not os_ or rank is None:
@@ -437,8 +457,11 @@ def add_repo(repo: str, tag: str | None, worker: str, max_size: int, id_override
             if m["versions"][0]["version"] == version:
                 return {"repo": repo, "id": pid, "status": "same", "version": version}
             m["versions"].insert(0, {"version": version, "assets": dict(sorted(assets.items()))})
-            known = {p["name"] for p in m["provides"]}
-            m["provides"] += [{"format": "VST3", "name": n} for n in names if n not in known]
+            # Shared releases use curated scanner names. A filename fallback can
+            # differ from the VST3 name, especially for Intel-only plugins.
+            if "assetPattern" not in m:
+                known = {p["name"] for p in m["provides"]}
+                m["provides"] += [{"format": "VST3", "name": n} for n in names if n not in known]
             status = "updated"
         else:
             owner = gh(f"users/{meta['owner']['login']}")
