@@ -1,0 +1,50 @@
+{
+  "id": "ca-72",
+  "name": "CA-72",
+  "developer": "Idle Foundry",
+  "description": "A circuit model of the early 1970s Minimoog Model D with monophonic and polyphonic modes.",
+  "repo": "https://github.com/idlefoundry/ca-72",
+  "license": "Apache-2.0",
+  "kind": "instrument",
+  "tags": [
+    "synth",
+    "analog"
+  ],
+  "provides": [
+    {
+      "format": "VST3",
+      "name": "CA-72"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.3.2",
+      "assets": {
+        "windows-x64": {
+          "url": "https://github.com/idlefoundry/ca-72/releases/download/v0.3.2/CA-72-0.3.2-Windows-x86_64.zip",
+          "sha256": "3ff9fc3c99e176bb10fc4504e77ea4e895d3e88409b003cde202b1fd9c39cc9d",
+          "size": 52380205,
+          "bundles": [
+            "CA-72.vst3"
+          ]
+        },
+        "macos-universal": {
+          "url": "https://github.com/idlefoundry/ca-72/releases/download/v0.3.2/CA-72-0.3.2-macOS.pkg",
+          "sha256": "786d1176101bb70741caefeb485f21e51d08f63cb311fd9bcc4067e378ca87ad",
+          "size": 130503336,
+          "bundles": [
+            "vst3.pkg/Payload/CA-72.vst3"
+          ]
+        },
+        "linux-x64": {
+          "url": "https://github.com/idlefoundry/ca-72/releases/download/v0.3.2/CA-72-0.3.2-Linux-x86_64.tar.gz",
+          "sha256": "14dc48a1f09657b0fa4aa9dd92da69c67f30d6826998c2b0afa6ea90efe1c0fe",
+          "size": 112247923,
+          "bundles": [
+            "CA-72-0.3.2-Linux-x86_64/CA-72.vst3"
+          ]
+        }
+      }
+    }
+  ]
+}
