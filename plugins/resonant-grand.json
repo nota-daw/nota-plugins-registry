@@ -1,0 +1,45 @@
+{
+  "id": "resonant-grand",
+  "name": "Resonant Grand",
+  "developer": "Nefoxya",
+  "description": "Physically modelled concert grand with no sample library: 18 presets, adjustable microphones and a Workshop panel for shaping the instrument.",
+  "homepage": "https://cyrcule.github.io/ResonantGand/",
+  "repo": "https://github.com/cyrcule/ResonantGand",
+  "license": "MIT",
+  "kind": "instrument",
+  "tags": [
+    "piano",
+    "physical-modeling",
+    "grand-piano"
+  ],
+  "notes": "The macOS build is ad hoc signed and not notarized; Gatekeeper may block it. Needs AVX2 + FMA on Windows.",
+  "provides": [
+    {
+      "format": "VST3",
+      "name": "Resonant Grand"
+    }
+  ],
+  "versions": [
+    {
+      "version": "12.1.0",
+      "assets": {
+        "macos-universal": {
+          "url": "https://github.com/cyrcule/ResonantGand/releases/download/v12.1.0/Resonant-Grand-v12-macOS.zip",
+          "sha256": "c223ca5f8dd15c235faa97cdba5432f3f7a1a492b845ef339a86cd077bf19978",
+          "size": 45313443,
+          "bundles": [
+            "Resonant Grand.vst3"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/cyrcule/ResonantGand/releases/download/v12.1.0/Resonant-Grand-v12-Windows.zip",
+          "sha256": "8390559b4f346d7f5e291558584878da01eb0aaabf3197f5c19385cc3e5728dc",
+          "size": 15684048,
+          "bundles": [
+            "Resonant Grand.vst3"
+          ]
+        }
+      }
+    }
+  ]
+}

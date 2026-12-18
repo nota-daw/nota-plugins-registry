@@ -1,0 +1,50 @@
+{
+  "id": "geode",
+  "name": "Geode",
+  "developer": "Epsilon Records",
+  "description": "Algorithmic reverb with Modern, Vintage and Plate algorithms, fourteen room models, a decay-rate EQ and impulse-response import.",
+  "homepage": "https://plugins.epsilonrecords.com/",
+  "repo": "https://github.com/epsilon-records/geode",
+  "license": "MIT",
+  "kind": "effect",
+  "tags": [
+    "reverb"
+  ],
+  "provides": [
+    {
+      "format": "VST3",
+      "name": "Geode"
+    }
+  ],
+  "versions": [
+    {
+      "version": "2.0",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/epsilon-records/geode/releases/download/v2.0/Geode-linux-x64.zip",
+          "sha256": "e6c3a86823dad4ae6d53ca399cb9e44eb93129adae5d747e43a2bac9f4bc5108",
+          "size": 2155862,
+          "bundles": [
+            "linux-x64/Geode.vst3"
+          ]
+        },
+        "macos-universal": {
+          "url": "https://github.com/epsilon-records/geode/releases/download/v2.0/Geode-macos-universal.zip",
+          "sha256": "313d7c389c882533cfee967d9b6a0e1487f063532340e3508d242eb538cc0a5f",
+          "size": 4979161,
+          "bundles": [
+            "macos-universal/Geode.vst3"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/epsilon-records/geode/releases/download/v2.0/Geode-windows-x64.zip",
+          "sha256": "15905df3d12e9679b20f4a12e350107b36ef857c623937673044f831550d7463",
+          "size": 2760171,
+          "bundles": [
+            "windows-x64/Geode.vst3"
+          ]
+        }
+      }
+    }
+  ]
+}

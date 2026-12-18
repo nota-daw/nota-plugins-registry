@@ -1,0 +1,51 @@
+{
+  "id": "talc",
+  "name": "Talc",
+  "developer": "Epsilon Records",
+  "description": "De-esser with single-vocal detection, wide-band or linear-phase split-band processing and a sibilance display.",
+  "homepage": "https://plugins.epsilonrecords.com/",
+  "repo": "https://github.com/epsilon-records/talc",
+  "license": "MIT",
+  "kind": "effect",
+  "tags": [
+    "de-esser",
+    "vocals"
+  ],
+  "provides": [
+    {
+      "format": "VST3",
+      "name": "Talc"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.1",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/epsilon-records/talc/releases/download/v1.1/Talc-linux-x64.zip",
+          "sha256": "f931bf0dd244a3f34cb7c9f34fe5b293606ebccb480ddd13efbddb8dcec378b1",
+          "size": 2031217,
+          "bundles": [
+            "linux-x64/Talc.vst3"
+          ]
+        },
+        "macos-universal": {
+          "url": "https://github.com/epsilon-records/talc/releases/download/v1.1/Talc-macos-universal.zip",
+          "sha256": "f6a8b0b524d791bb2730bc024bb2b47618ec4254fd20017b4fb6b2ffb1c2535c",
+          "size": 4681905,
+          "bundles": [
+            "macos-universal/Talc.vst3"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/epsilon-records/talc/releases/download/v1.1/Talc-windows-x64.zip",
+          "sha256": "1ea8d9c505970669757873a2f39fd70645e827a0193841ea599062320170a211",
+          "size": 2654911,
+          "bundles": [
+            "windows-x64/Talc.vst3"
+          ]
+        }
+      }
+    }
+  ]
+}

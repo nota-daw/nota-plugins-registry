@@ -1,0 +1,51 @@
+{
+  "id": "strata",
+  "name": "Strata",
+  "developer": "Epsilon Records",
+  "description": "Tape-style stereo delay with extra taps on each line, six filters in the feedback loop and a drag-and-drop modulation system.",
+  "homepage": "https://plugins.epsilonrecords.com/",
+  "repo": "https://github.com/epsilon-records/strata",
+  "license": "MIT",
+  "kind": "effect",
+  "tags": [
+    "delay",
+    "tape"
+  ],
+  "provides": [
+    {
+      "format": "VST3",
+      "name": "Strata"
+    }
+  ],
+  "versions": [
+    {
+      "version": "3.1",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/epsilon-records/strata/releases/download/v3.1/Strata-linux-x64.zip",
+          "sha256": "03c06f0fa1e298b14f51a3653f5df64491f41be5be5780cd0bc56d8b8a91ddfc",
+          "size": 2511151,
+          "bundles": [
+            "linux-x64/Strata.vst3"
+          ]
+        },
+        "macos-universal": {
+          "url": "https://github.com/epsilon-records/strata/releases/download/v3.1/Strata-macos-universal.zip",
+          "sha256": "4190e1255c8e3c46d6344dee5fbf8161614c02cb8562a898f57ea5ec1b648a9d",
+          "size": 5607642,
+          "bundles": [
+            "macos-universal/Strata.vst3"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/epsilon-records/strata/releases/download/v3.1/Strata-windows-x64.zip",
+          "sha256": "e0cd737556de615ec0fb91dab36a134d1d1dcb4d1ea4524dbcacd66260863f5c",
+          "size": 3112455,
+          "bundles": [
+            "windows-x64/Strata.vst3"
+          ]
+        }
+      }
+    }
+  ]
+}

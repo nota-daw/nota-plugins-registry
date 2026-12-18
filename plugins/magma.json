@@ -1,0 +1,51 @@
+{
+  "id": "magma",
+  "name": "Magma",
+  "developer": "Epsilon Records",
+  "description": "Multiband distortion with up to six bands, 28 tube, tape, amp and saturation styles, linear-phase crossovers and a modulation system.",
+  "homepage": "https://plugins.epsilonrecords.com/",
+  "repo": "https://github.com/epsilon-records/magma",
+  "license": "MIT",
+  "kind": "effect",
+  "tags": [
+    "distortion",
+    "multiband"
+  ],
+  "provides": [
+    {
+      "format": "VST3",
+      "name": "Magma"
+    }
+  ],
+  "versions": [
+    {
+      "version": "2.1",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/epsilon-records/magma/releases/download/v2.1/Magma-linux-x64.zip",
+          "sha256": "a00018385783c8d872680219d507502825d6a209128dabf8b75163a3e8655bd1",
+          "size": 2275030,
+          "bundles": [
+            "linux-x64/Magma.vst3"
+          ]
+        },
+        "macos-universal": {
+          "url": "https://github.com/epsilon-records/magma/releases/download/v2.1/Magma-macos-universal.zip",
+          "sha256": "8b2b02d800a428209c7f01a08805db9e56b34a5cc85a7b45c3784491390c4df0",
+          "size": 5287310,
+          "bundles": [
+            "macos-universal/Magma.vst3"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/epsilon-records/magma/releases/download/v2.1/Magma-windows-x64.zip",
+          "sha256": "d1c7b23439efd26f605c2151572ba106ef7b87ab6790c77303f0917a21301f1f",
+          "size": 2880997,
+          "bundles": [
+            "windows-x64/Magma.vst3"
+          ]
+        }
+      }
+    }
+  ]
+}

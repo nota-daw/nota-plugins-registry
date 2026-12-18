@@ -1,0 +1,51 @@
+{
+  "id": "obsidian",
+  "name": "Obsidian",
+  "developer": "Epsilon Records",
+  "description": "Polysynth with four oscillators, four filters, built-in effects, an arpeggiator and a drag-and-drop modulation system.",
+  "homepage": "https://plugins.epsilonrecords.com/",
+  "repo": "https://github.com/epsilon-records/obsidian",
+  "license": "MIT",
+  "kind": "instrument",
+  "tags": [
+    "synth",
+    "polysynth"
+  ],
+  "provides": [
+    {
+      "format": "VST3",
+      "name": "Obsidian"
+    }
+  ],
+  "versions": [
+    {
+      "version": "3.1",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/epsilon-records/obsidian/releases/download/v3.1/Obsidian-linux-x64.zip",
+          "sha256": "00c7ba4f10cb601592c3e8da7d441d4f38f58ed8663d74283b3745e5f1139e8b",
+          "size": 2939395,
+          "bundles": [
+            "linux-x64/Obsidian.vst3"
+          ]
+        },
+        "macos-universal": {
+          "url": "https://github.com/epsilon-records/obsidian/releases/download/v3.1/Obsidian-macos-universal.zip",
+          "sha256": "c4f49ce23391e0de8771160b0636deb1c3d20e9dff07bba8c0e70c6c05c598a3",
+          "size": 6154856,
+          "bundles": [
+            "macos-universal/Obsidian.vst3"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/epsilon-records/obsidian/releases/download/v3.1/Obsidian-windows-x64.zip",
+          "sha256": "0879480cc481e8fdf1ba773503a273c76a03d1c34130d3dca6bc5ff10a3ca8b4",
+          "size": 3537871,
+          "bundles": [
+            "windows-x64/Obsidian.vst3"
+          ]
+        }
+      }
+    }
+  ]
+}

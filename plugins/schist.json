@@ -1,0 +1,51 @@
+{
+  "id": "schist",
+  "name": "Schist",
+  "developer": "Epsilon Records",
+  "description": "Multiband compressor and expander with up to six freely placed bands and a per-band detection range.",
+  "homepage": "https://plugins.epsilonrecords.com/",
+  "repo": "https://github.com/epsilon-records/schist",
+  "license": "MIT",
+  "kind": "effect",
+  "tags": [
+    "compressor",
+    "multiband"
+  ],
+  "provides": [
+    {
+      "format": "VST3",
+      "name": "Schist"
+    }
+  ],
+  "versions": [
+    {
+      "version": "2.1",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/epsilon-records/schist/releases/download/v2.1/Schist-linux-x64.zip",
+          "sha256": "7c69267b13deb7a5611341765d6eee83bc7a0ea136405b98a61076fc13b1b7c5",
+          "size": 2251844,
+          "bundles": [
+            "linux-x64/Schist.vst3"
+          ]
+        },
+        "macos-universal": {
+          "url": "https://github.com/epsilon-records/schist/releases/download/v2.1/Schist-macos-universal.zip",
+          "sha256": "f99037a4bcd8f5dc2e9c7aa66015bc39bd0a56bb6671da2ad65a0832ed89f81b",
+          "size": 5062575,
+          "bundles": [
+            "macos-universal/Schist.vst3"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/epsilon-records/schist/releases/download/v2.1/Schist-windows-x64.zip",
+          "sha256": "adb7e46b3941f0c6c45aa8d5b65694a76ecb1c87b5c0fac360decdb38ddd0bb6",
+          "size": 2868183,
+          "bundles": [
+            "windows-x64/Schist.vst3"
+          ]
+        }
+      }
+    }
+  ]
+}

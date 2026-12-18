@@ -1,0 +1,51 @@
+{
+  "id": "caldera",
+  "name": "Caldera",
+  "developer": "Epsilon Records",
+  "description": "Stereo filter effect with up to four filters in serial, parallel or paired routings, eleven styles and a drag-and-drop modulation system.",
+  "homepage": "https://plugins.epsilonrecords.com/",
+  "repo": "https://github.com/epsilon-records/caldera",
+  "license": "MIT",
+  "kind": "effect",
+  "tags": [
+    "filter",
+    "modulation"
+  ],
+  "provides": [
+    {
+      "format": "VST3",
+      "name": "Caldera"
+    }
+  ],
+  "versions": [
+    {
+      "version": "3.1",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/epsilon-records/caldera/releases/download/v3.1/Caldera-linux-x64.zip",
+          "sha256": "3cf27c1cb72a4654d9dc36c821d148a812ee5486a866da65b33c8a84aeeebaf9",
+          "size": 2265199,
+          "bundles": [
+            "linux-x64/Caldera.vst3"
+          ]
+        },
+        "macos-universal": {
+          "url": "https://github.com/epsilon-records/caldera/releases/download/v3.1/Caldera-macos-universal.zip",
+          "sha256": "49cedf16b12fd2083d5f6d5dc92da0356bf789c3b876727020c33e2d612721df",
+          "size": 5239203,
+          "bundles": [
+            "macos-universal/Caldera.vst3"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/epsilon-records/caldera/releases/download/v3.1/Caldera-windows-x64.zip",
+          "sha256": "5cbcf58c8906b84ae4560eb6581475a55f97f3e0a9e7b08041582ef7609b61e8",
+          "size": 2873207,
+          "bundles": [
+            "windows-x64/Caldera.vst3"
+          ]
+        }
+      }
+    }
+  ]
+}

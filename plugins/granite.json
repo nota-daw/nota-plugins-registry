@@ -1,0 +1,51 @@
+{
+  "id": "granite",
+  "name": "Granite",
+  "developer": "Epsilon Records",
+  "description": "Look-ahead brickwall limiter for mastering and mix buses with eight styles, true-peak limiting, an external sidechain and loudness metering.",
+  "homepage": "https://plugins.epsilonrecords.com/",
+  "repo": "https://github.com/epsilon-records/granite",
+  "license": "MIT",
+  "kind": "effect",
+  "tags": [
+    "limiter",
+    "mastering"
+  ],
+  "provides": [
+    {
+      "format": "VST3",
+      "name": "Granite"
+    }
+  ],
+  "versions": [
+    {
+      "version": "2.1",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/epsilon-records/granite/releases/download/v2.1/Granite-linux-x64.zip",
+          "sha256": "df555833a319bb4bce573cb6adea74ce9e8f932dab31e19eb38b294707fac45e",
+          "size": 2177080,
+          "bundles": [
+            "linux-x64/Granite.vst3"
+          ]
+        },
+        "macos-universal": {
+          "url": "https://github.com/epsilon-records/granite/releases/download/v2.1/Granite-macos-universal.zip",
+          "sha256": "2d954f299693aaf55a21d379c960c65f0b1e459dff9d2dba03141c3e750d3e46",
+          "size": 4878435,
+          "bundles": [
+            "macos-universal/Granite.vst3"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/epsilon-records/granite/releases/download/v2.1/Granite-windows-x64.zip",
+          "sha256": "89a6d478ced0bcf53a01f6198de0b04f59cc401bf7f16b99b50c7693c80217fe",
+          "size": 2797842,
+          "bundles": [
+            "windows-x64/Granite.vst3"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "mica",
+  "name": "Mica",
+  "developer": "Epsilon Records",
+  "description": "Equalizer with up to 24 bands, zero-latency, natural- and linear-phase modes, dynamic and spectral EQ, EQ Match and a spectrum analyser.",
+  "homepage": "https://plugins.epsilonrecords.com/",
+  "repo": "https://github.com/epsilon-records/mica",
+  "license": "MIT",
+  "kind": "effect",
+  "tags": [
+    "equalizer",
+    "dynamic-eq"
+  ],
+  "provides": [
+    {
+      "format": "VST3",
+      "name": "Mica"
+    }
+  ],
+  "versions": [
+    {
+      "version": "2.1",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/epsilon-records/mica/releases/download/v2.1/Mica-linux-x64.zip",
+          "sha256": "fd66b8274f5712a6b43734bbc3893ccee435697fadd3c4d580ef21642ae3c803",
+          "size": 2287133,
+          "bundles": [
+            "linux-x64/Mica.vst3"
+          ]
+        },
+        "macos-universal": {
+          "url": "https://github.com/epsilon-records/mica/releases/download/v2.1/Mica-macos-universal.zip",
+          "sha256": "f88ea48e01d829a0b4a801683fa2c9c98c4ddc372ba863a950953738d4286ee0",
+          "size": 5208256,
+          "bundles": [
+            "macos-universal/Mica.vst3"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/epsilon-records/mica/releases/download/v2.1/Mica-windows-x64.zip",
+          "sha256": "12ec9950fdae45a372072b4de37d0ec1d8dbcbd3fdb07b6c969a45a7eddc77ba",
+          "size": 2882949,
+          "bundles": [
+            "windows-x64/Mica.vst3"
+          ]
+        }
+      }
+    }
+  ]
+}

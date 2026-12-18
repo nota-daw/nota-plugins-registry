@@ -1,0 +1,51 @@
+{
+  "id": "monolith",
+  "name": "Monolith",
+  "developer": "Epsilon Records",
+  "description": "Subtractive synth with a morphing oscillator, a self-oscillating multimode filter, two envelopes, an LFO and mono or 10-voice polyphony.",
+  "homepage": "https://plugins.epsilonrecords.com/",
+  "repo": "https://github.com/epsilon-records/monolith",
+  "license": "MIT",
+  "kind": "instrument",
+  "tags": [
+    "synth",
+    "subtractive"
+  ],
+  "provides": [
+    {
+      "format": "VST3",
+      "name": "Monolith"
+    }
+  ],
+  "versions": [
+    {
+      "version": "2.1",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/epsilon-records/monolith/releases/download/v2.1/Monolith-linux-x64.zip",
+          "sha256": "e7ea7c3a2705d3168a05d192f3f29fb92d64e80156aa2a643cc8b2570cbe5382",
+          "size": 1925511,
+          "bundles": [
+            "linux-x64/Monolith.vst3"
+          ]
+        },
+        "macos-universal": {
+          "url": "https://github.com/epsilon-records/monolith/releases/download/v2.1/Monolith-macos-universal.zip",
+          "sha256": "c4b0d4db549ce5cf72ca591f8b73c1e0637cab538b57a3a9100de984ca8b59d0",
+          "size": 4565872,
+          "bundles": [
+            "macos-universal/Monolith.vst3"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/epsilon-records/monolith/releases/download/v2.1/Monolith-windows-x64.zip",
+          "sha256": "79b0ffe1a57ed0396ce3b4a5820409317949ad1055fccada724b5f2a8e3d0525",
+          "size": 2548955,
+          "bundles": [
+            "windows-x64/Monolith.vst3"
+          ]
+        }
+      }
+    }
+  ]
+}

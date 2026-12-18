@@ -1,0 +1,50 @@
+{
+  "id": "basalt",
+  "name": "Basalt",
+  "developer": "Epsilon Records",
+  "description": "Dual multimode filter for live use: big controls, no modulation to program and light CPU use.",
+  "homepage": "https://plugins.epsilonrecords.com/",
+  "repo": "https://github.com/epsilon-records/basalt",
+  "license": "MIT",
+  "kind": "effect",
+  "tags": [
+    "filter"
+  ],
+  "provides": [
+    {
+      "format": "VST3",
+      "name": "Basalt"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.2",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/epsilon-records/basalt/releases/download/v1.2/Basalt-linux-x64.zip",
+          "sha256": "cf079cf9215dce9e01ebf2de298a49392b823b5b24052a0dfa8c4e7cd9b44bf0",
+          "size": 1917018,
+          "bundles": [
+            "linux-x64/Basalt.vst3"
+          ]
+        },
+        "macos-universal": {
+          "url": "https://github.com/epsilon-records/basalt/releases/download/v1.2/Basalt-macos-universal.zip",
+          "sha256": "91731f874b01fbb64138128b74dd78f1a88fa9590a9809c1f8d39e2ce26e88a5",
+          "size": 4528377,
+          "bundles": [
+            "macos-universal/Basalt.vst3"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/epsilon-records/basalt/releases/download/v1.2/Basalt-windows-x64.zip",
+          "sha256": "ebfd8f756f1433f547261fe659250dd7efc44855b96282511a67644ed9e321d7",
+          "size": 2543705,
+          "bundles": [
+            "windows-x64/Basalt.vst3"
+          ]
+        }
+      }
+    }
+  ]
+}

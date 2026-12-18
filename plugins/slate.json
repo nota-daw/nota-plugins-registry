@@ -1,0 +1,51 @@
+{
+  "id": "slate",
+  "name": "Slate",
+  "developer": "Epsilon Records",
+  "description": "Gate, expander and ducker with six styles, sidechain filters and MIDI triggering.",
+  "homepage": "https://plugins.epsilonrecords.com/",
+  "repo": "https://github.com/epsilon-records/slate",
+  "license": "MIT",
+  "kind": "effect",
+  "tags": [
+    "gate",
+    "dynamics"
+  ],
+  "provides": [
+    {
+      "format": "VST3",
+      "name": "Slate"
+    }
+  ],
+  "versions": [
+    {
+      "version": "2.1",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/epsilon-records/slate/releases/download/v2.1/Slate-linux-x64.zip",
+          "sha256": "f5775e0b9b157720b02d3b32686387b0b8652bc3f2509e7b2ba048728c2b5b10",
+          "size": 2252724,
+          "bundles": [
+            "linux-x64/Slate.vst3"
+          ]
+        },
+        "macos-universal": {
+          "url": "https://github.com/epsilon-records/slate/releases/download/v2.1/Slate-macos-universal.zip",
+          "sha256": "d1eaf36d63d9eb10c40346aba5b3344731a50d3f9ab99058170eae79dc42c88c",
+          "size": 4906130,
+          "bundles": [
+            "macos-universal/Slate.vst3"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/epsilon-records/slate/releases/download/v2.1/Slate-windows-x64.zip",
+          "sha256": "82159a6db6c0a1e8f25039ac5818299f3481f6d375b6631bbd7fbcd080343ec1",
+          "size": 2878085,
+          "bundles": [
+            "windows-x64/Slate.vst3"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "w1limiter",
+  "name": "W1 Limiter",
+  "developer": "George Yohng",
+  "description": "Look-ahead peak limiter with threshold, ceiling, release and adaptive release controls and 64 samples of latency.",
+  "homepage": "https://www.yohng.com/software/w1limit.html",
+  "repo": "https://github.com/gyohng/w1limiter",
+  "license": "MIT",
+  "kind": "effect",
+  "tags": [
+    "limiter",
+    "dynamics",
+    "mastering"
+  ],
+  "notes": "Windows builds ship only as an installer; install them from the project page.",
+  "provides": [
+    {
+      "format": "VST3",
+      "name": "W1 Limiter"
+    }
+  ],
+  "versions": [
+    {
+      "version": "3.1.33",
+      "assets": {
+        "macos-universal": {
+          "url": "https://github.com/gyohng/w1limiter/releases/download/v3.1.33/w1limiter-3.1.33-mac.pkg",
+          "sha256": "cdec602745dafc26a8ca992d3fb7d4e57f19724b6b5676e59963381e7418a6b1",
+          "size": 38798843,
+          "bundles": [
+            "vst3.pkg/Payload/George Yohng's W1 Limiter.vst3"
+          ]
+        }
+      }
+    }
+  ]
+}

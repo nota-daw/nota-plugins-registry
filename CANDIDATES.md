@@ -3,7 +3,7 @@
 Repositories checked for the registry that are **not** listed yet, and why. Re-check one with
 `python3 scripts/add.py owner/repo` when its situation changes (a license file, a VST3 archive, a stable release).
 
-## No OSI license detected (103)
+## No OSI license detected (111)
 
 - [akustikrausch/FXChainPlayer-Releases](https://github.com/akustikrausch/FXChainPlayer-Releases) — None
 - [ameyakakade/drummock](https://github.com/ameyakakade/drummock) — None
@@ -108,8 +108,16 @@ Repositories checked for the registry that are **not** listed yet, and why. Re-c
 - [subhankardas15071992-cloud/protoplug](https://github.com/subhankardas15071992-cloud/protoplug) — NOASSERTION
 - [surge-synthesizer/b-step](https://github.com/surge-synthesizer/b-step) — NOASSERTION
 - [torsion-audio/scyclone](https://github.com/torsion-audio/scyclone) — NOASSERTION
+- [GareBear99/AETHER_Choir-Atmosphere-Designer](https://github.com/GareBear99/AETHER_Choir-Atmosphere-Designer) — None; no release either
+- [GareBear99/FreeSampler_v0.3](https://github.com/GareBear99/FreeSampler_v0.3) — None; no release either
+- [GareBear99/PaintMask_Free-JUCE-Plugin](https://github.com/GareBear99/PaintMask_Free-JUCE-Plugin) — None; no release either
+- [GareBear99/RiftWaveSuite_RiftSynth_WaveForm_Lite](https://github.com/GareBear99/RiftWaveSuite_RiftSynth_WaveForm_Lite) — None; no release either
+- [GareBear99/Therum_JUCE-Plugin](https://github.com/GareBear99/Therum_JUCE-Plugin) — None; no release either
+- [GareBear99/WhisperGate_Free-JUCE-Plugin](https://github.com/GareBear99/WhisperGate_Free-JUCE-Plugin) — None; no release either
+- [GareBear99/WURP_Toxic-Motion-Engine_JUCE](https://github.com/GareBear99/WURP_Toxic-Motion-Engine_JUCE) — None; no release either
+- [GareBear99/XyloCore](https://github.com/GareBear99/XyloCore) — None; no release either
 
-## No VST3 in the release archives (57)
+## No VST3 in the release archives (58)
 
 - [alexanderwanyoike/vibez](https://github.com/alexanderwanyoike/vibez) — CLAP/LV2/VST2 only, or installer
 - [alexwest1981/sonix](https://github.com/alexwest1981/sonix) — CLAP/LV2/VST2 only, or installer
@@ -168,8 +176,9 @@ Repositories checked for the registry that are **not** listed yet, and why. Re-c
 - [zynaddsubfx/zynaddsubfx](https://github.com/zynaddsubfx/zynaddsubfx) — CLAP/LV2/VST2 only, or installer
 - [mikeoliphant/stompbox](https://github.com/mikeoliphant/stompbox) — no VST3 bundle inside
 - [synthesis/ftmsynth](https://github.com/synthesis/ftmsynth) — no VST3 bundle inside
+- [enummusic/allpassphase](https://github.com/enummusic/allpassphase) — VST2 only (.dll/.vst); no license file either
 
-## Pre-releases only (87)
+## Pre-releases only (88)
 
 - [AkiyukiOkayasu/ImpulseResponseMeasurement](https://github.com/AkiyukiOkayasu/ImpulseResponseMeasurement)
 - [ales-tsurko/kotoist](https://github.com/ales-tsurko/kotoist)
@@ -258,6 +267,7 @@ Repositories checked for the registry that are **not** listed yet, and why. Re-c
 - [surge-synthesizer/tuning-workbench-synth](https://github.com/surge-synthesizer/tuning-workbench-synth)
 - [titanchariotsbb/glorious](https://github.com/titanchariotsbb/glorious)
 - [webprofusion/soundshed-guitar](https://github.com/webprofusion/soundshed-guitar)
+- [Planetary-Records/air-synth](https://github.com/Planetary-Records/air-synth) — early alpha, Windows VST3 only
 
 ## Installers only (23)
 
@@ -292,7 +302,7 @@ Repositories checked for the registry that are **not** listed yet, and why. Re-c
 - [Kanebos9/BASAMAK](https://github.com/Kanebos9/BASAMAK) — BASAMAK-1.6.0-Linux.zip, BASAMAK-1.6.0-macOS.zip, BASAMAK-1.6.0-Windows.zip
 - [VASTDynamics/Vaporizer2](https://github.com/VASTDynamics/Vaporizer2) — Vaporizer2_installer_OSX64_3.5.0.zip, Vaporizer2_installer_win_3.5.0.zip
 
-## Curated out (30)
+## Curated out (57)
 
 Templates, games, hardware-specific editors, and plugins that need an external app, server or API.
 
@@ -326,6 +336,33 @@ Templates, games, hardware-specific editors, and plugins that need an external a
 - [Torsion-Audio/nn-inference-template](https://github.com/Torsion-Audio/nn-inference-template) — code template
 - [valeriorlandini/theinformer](https://github.com/valeriorlandini/theinformer) — framework, needs its broadcast app
 - [tone-3000/tone3000-plugin](https://github.com/tone-3000/tone3000-plugin) — loads tones from a TONE3000 account
+- [DerpcatMusic/KONTRA](https://github.com/DerpcatMusic/KONTRA) — the release binary embeds an unlicensed Kontakt-format parser (`ni-file`; its THIRD_PARTY.md says redistribution is unresolved); alpha software
+- [ad-si/awesome-music-production](https://github.com/ad-si/awesome-music-production) — a list, not a plugin
+- [viktorbezdek/awesome-github-projects](https://github.com/viktorbezdek/awesome-github-projects) — a list, not a plugin
+- [sudara/awesome-juce](https://github.com/sudara/awesome-juce) — a list, not a plugin
+- [twinysam/FreeAudioPluginList](https://github.com/twinysam/FreeAudioPluginList) — a list, not a plugin
+- [GareBear99/awesome-audio-lists](https://github.com/GareBear99/awesome-audio-lists) — a list, not a plugin
+- [GareBear99/awesome-audio-plugins-dev](https://github.com/GareBear99/awesome-audio-plugins-dev) — a list, not a plugin
+- [GareBear99/awesome-music-platforms](https://github.com/GareBear99/awesome-music-platforms) — a list, not a plugin
+- [GareBear99/awesome-python-audio-science](https://github.com/GareBear99/awesome-python-audio-science) — a list, not a plugin
+- [GareBear99/TizWildinEntertainmentHUB](https://github.com/GareBear99/TizWildinEntertainmentHUB) — a hub site, not a plugin
+- [GareBear99/TizWildin-Release-Vault](https://github.com/GareBear99/TizWildin-Release-Vault) — music releases, not plugins
+- [GareBear99/Free-808-Producer-Kit](https://github.com/GareBear99/Free-808-Producer-Kit) — a sample pack
+- [GareBear99/Free-Dark-Piano-Sound-Kit](https://github.com/GareBear99/Free-Dark-Piano-Sound-Kit) — a sample pack
+- [GareBear99/Free-Future-Bass-Producer-Kit](https://github.com/GareBear99/Free-Future-Bass-Producer-Kit) — a sample pack
+- [GareBear99/Free-Riser-Producer-Kit](https://github.com/GareBear99/Free-Riser-Producer-Kit) — a sample pack
+- [GareBear99/Free-Violin-Synth-Sample-Kit](https://github.com/GareBear99/Free-Violin-Synth-Sample-Kit) — a sample pack
+- [GareBear99/Phonk_Producer_Toolkit](https://github.com/GareBear99/Phonk_Producer_Toolkit) — a sample pack
+- [DISTRHO/DPF](https://github.com/DISTRHO/DPF) — a plugin framework
+- [free-audio/clap](https://github.com/free-audio/clap) — the plugin standard, not a plugin
+- [steinbergmedia/vst3sdk](https://github.com/steinbergmedia/vst3sdk) — the VST3 SDK
+- [Tracktion/pluginval](https://github.com/Tracktion/pluginval) — developer tool (plugin validator)
+- [SimZhou/vscode-audiolens](https://github.com/SimZhou/vscode-audiolens) — a VS Code extension
+- [NVIDIA/personaplex](https://github.com/NVIDIA/personaplex) — a speech model, not a plugin
+- [GareBear99/VF-PlexLab](https://github.com/GareBear99/VF-PlexLab) — needs the NVIDIA PersonaPlex backend
+- [GareBear99/PAP-Forge-Audio](https://github.com/GareBear99/PAP-Forge-Audio) — developer tool (generates plugin projects)
+- [GareBear99/Voxel_Audio](https://github.com/GareBear99/Voxel_Audio) — a desktop app, not a plugin
+- [GareBear99/ARC-Core](https://github.com/GareBear99/ARC-Core) — a framework, not a plugin
 
 ## Removed: upstream repository gone (3)
 
@@ -343,7 +380,7 @@ The same plugin is listed already: its VST3 name or its repo.
 - [martindylan/granola](https://github.com/martindylan/granola) — duplicate of camomile (provides 'Camomile')
 - [erosmarcello/the-kiss-of-shame-rev2](https://github.com/erosmarcello/the-kiss-of-shame-rev2) — duplicate of thekissofshame (provides 'The Kiss Of Shame')
 
-## Release has no archive for macOS/Windows/Linux (208)
+## Release has no archive for macOS/Windows/Linux (221)
 
 Mostly libraries, apps or plugins that publish no binaries.
 
@@ -555,3 +592,16 @@ Mostly libraries, apps or plugins that publish no binaries.
 - [rudro085/proco-rat](https://github.com/rudro085/proco-rat)
 - [sout233/folder](https://github.com/sout233/folder)
 - [sout233/im_disperser](https://github.com/sout233/im_disperser)
+- [chab/oxo_synth2](https://github.com/chab/oxo_synth2) — no GitHub release; the official builds are hosted on oxo-music.com
+- [airwindows/airwindows](https://github.com/airwindows/airwindows) — source only; the binaries ship from airwindows.com
+- [lkjbdsp/lkjb-plugins](https://github.com/lkjbdsp/lkjb-plugins) — no GitHub release; the binaries ship from the project site
+- [epsilon-records/epsilon-plugins](https://github.com/epsilon-records/epsilon-plugins) — index repository; its fifteen plugins are listed under their own repos
+- [natehouk/epsilon-plugins](https://github.com/natehouk/epsilon-plugins) — former name of epsilon-records/epsilon-plugins
+- [GareBear99/BassMaid](https://github.com/GareBear99/BassMaid) — tags only, no published release
+- [GareBear99/ChainMaid](https://github.com/GareBear99/ChainMaid) — tags only, no published release
+- [GareBear99/FreeVox8](https://github.com/GareBear99/FreeVox8) — no release
+- [GareBear99/GlueMaid](https://github.com/GareBear99/GlueMaid) — tags only, no published release
+- [GareBear99/MeterMaid](https://github.com/GareBear99/MeterMaid) — tags only, no published release
+- [GareBear99/MixMaid](https://github.com/GareBear99/MixMaid) — tags only, no published release
+- [GareBear99/MultiMaid](https://github.com/GareBear99/MultiMaid) — tags only, no published release
+- [GareBear99/SpaceMaid](https://github.com/GareBear99/SpaceMaid) — tags only, no published release

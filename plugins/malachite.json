@@ -1,0 +1,52 @@
+{
+  "id": "malachite",
+  "name": "Malachite",
+  "developer": "Epsilon Records",
+  "description": "Acid bass synth with a squelchy resonant filter, accent and slide, and a 16-step pattern sequencer.",
+  "homepage": "https://plugins.epsilonrecords.com/",
+  "repo": "https://github.com/epsilon-records/malachite",
+  "license": "MIT",
+  "kind": "instrument",
+  "tags": [
+    "synth",
+    "acid",
+    "sequencer"
+  ],
+  "provides": [
+    {
+      "format": "VST3",
+      "name": "Malachite"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.2.0",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/epsilon-records/malachite/releases/download/v1.2.0/Malachite-linux-x64.zip",
+          "sha256": "de41b4b7d52d40eb83ef45abb4294b5978f494e6f26379543cb24a0e72967efb",
+          "size": 2007088,
+          "bundles": [
+            "linux-x64/Malachite.vst3"
+          ]
+        },
+        "macos-universal": {
+          "url": "https://github.com/epsilon-records/malachite/releases/download/v1.2.0/Malachite-macos-universal.zip",
+          "sha256": "3cd925036b6136089488e9aa1cb12075dfc52c32e158f1e2f5b7aea804d90b34",
+          "size": 4656611,
+          "bundles": [
+            "macos-universal/Malachite.vst3"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/epsilon-records/malachite/releases/download/v1.2.0/Malachite-windows-x64.zip",
+          "sha256": "818dad907a0de19d3ea6ec0671bac6d93b37df702ee4c5860552920d67b505b1",
+          "size": 2645440,
+          "bundles": [
+            "windows-x64/Malachite.vst3"
+          ]
+        }
+      }
+    }
+  ]
+}

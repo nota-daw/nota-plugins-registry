@@ -1,0 +1,51 @@
+{
+  "id": "gneiss",
+  "name": "Gneiss",
+  "developer": "Epsilon Records",
+  "description": "Stereo compressor with 14 styles from clean to vari-mu, upward compression, lookahead, mid/side and a 6-band sidechain EQ.",
+  "homepage": "https://plugins.epsilonrecords.com/",
+  "repo": "https://github.com/epsilon-records/gneiss",
+  "license": "MIT",
+  "kind": "effect",
+  "tags": [
+    "compressor",
+    "dynamics"
+  ],
+  "provides": [
+    {
+      "format": "VST3",
+      "name": "Gneiss"
+    }
+  ],
+  "versions": [
+    {
+      "version": "2.1",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/epsilon-records/gneiss/releases/download/v2.1/Gneiss-linux-x64.zip",
+          "sha256": "01ce9b15a29b16141e25382350d9c95206764697602b1eaff6e0ee7342e207cf",
+          "size": 2081173,
+          "bundles": [
+            "linux-x64/Gneiss.vst3"
+          ]
+        },
+        "macos-universal": {
+          "url": "https://github.com/epsilon-records/gneiss/releases/download/v2.1/Gneiss-macos-universal.zip",
+          "sha256": "3d80f6b4c0499631c7ebc01cc98a29f7f0f0722bdc7d21e1c8c8ea7b4ab0f173",
+          "size": 4885074,
+          "bundles": [
+            "macos-universal/Gneiss.vst3"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/epsilon-records/gneiss/releases/download/v2.1/Gneiss-windows-x64.zip",
+          "sha256": "201e977d67b150f24ee53bb806d5746252651dcdcef4e5c3d51c9da2160ff2c1",
+          "size": 2699261,
+          "bundles": [
+            "windows-x64/Gneiss.vst3"
+          ]
+        }
+      }
+    }
+  ]
+}

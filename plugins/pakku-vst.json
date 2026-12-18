@@ -1,0 +1,38 @@
+{
+  "id": "pakku-vst",
+  "name": "Pakku",
+  "developer": "Daniel Alves",
+  "description": "Three-band transient shaper that reshapes the attack and sustain of each band, with a tone section, parallel compression and a ceiling stage.",
+  "homepage": "https://danielalves96.github.io/pakku-vst",
+  "repo": "https://github.com/danielalves96/pakku-vst",
+  "license": "AGPL-3.0",
+  "kind": "effect",
+  "tags": [
+    "transient",
+    "dynamics",
+    "multiband"
+  ],
+  "notes": "Windows builds ship only as an installer; install them from the project page.",
+  "provides": [
+    {
+      "format": "VST3",
+      "name": "Pakku"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "assets": {
+        "macos-universal": {
+          "url": "https://github.com/danielalves96/pakku-vst/releases/download/v1.0.0/Pakku-1.0.0-macOS.zip",
+          "sha256": "2c20de771bbe4120e60b41498eb147253b966125865a6011eaa688806d5d939a",
+          "size": 8808477,
+          "inner": "Pakku-1.0.0.pkg",
+          "bundles": [
+            "Pakku-VST3.pkg/Payload/Pakku.vst3"
+          ]
+        }
+      }
+    }
+  ]
+}

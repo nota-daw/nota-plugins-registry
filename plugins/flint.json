@@ -1,0 +1,51 @@
+{
+  "id": "flint",
+  "name": "Flint",
+  "developer": "Epsilon Records",
+  "description": "Small characterful filter: one 12 dB low or high pass that runs up to self-oscillation, a saturating input stage and an envelope follower.",
+  "homepage": "https://plugins.epsilonrecords.com/",
+  "repo": "https://github.com/epsilon-records/flint",
+  "license": "MIT",
+  "kind": "effect",
+  "tags": [
+    "filter",
+    "saturation"
+  ],
+  "provides": [
+    {
+      "format": "VST3",
+      "name": "Flint"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.1",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/epsilon-records/flint/releases/download/v1.1/Flint-linux-x64.zip",
+          "sha256": "c391735b6730e495334539611d9c76333ac6f0145ff1322699db9f05f19b9075",
+          "size": 1865850,
+          "bundles": [
+            "linux-x64/Flint.vst3"
+          ]
+        },
+        "macos-universal": {
+          "url": "https://github.com/epsilon-records/flint/releases/download/v1.1/Flint-macos-universal.zip",
+          "sha256": "3c129ee12fb44345e2a00a2b775760171391703da039fd8864fc8a49c6981eab",
+          "size": 4499129,
+          "bundles": [
+            "macos-universal/Flint.vst3"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/epsilon-records/flint/releases/download/v1.1/Flint-windows-x64.zip",
+          "sha256": "c8695edcf7cf417499efd5efdaba5eb3cc73bb43bcc9d0292dad191e758385d6",
+          "size": 2488846,
+          "bundles": [
+            "windows-x64/Flint.vst3"
+          ]
+        }
+      }
+    }
+  ]
+}
