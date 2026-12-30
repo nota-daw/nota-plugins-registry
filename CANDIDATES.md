@@ -580,9 +580,10 @@ Mostly libraries, apps or plugins that publish no binaries.
 - [GareBear99/MultiMaid](https://github.com/GareBear99/MultiMaid) — tags only, no published release
 - [GareBear99/SpaceMaid](https://github.com/GareBear99/SpaceMaid) — tags only, no published release
 
-## CLAP, LV2 or VST2 that Nota can't use (19)
+## CLAP, LV2 or VST2 that Nota can't use (20)
 
 - [AidaDSP/aidadsp-lv2](https://github.com/AidaDSP/aidadsp-lv2) — LV2 builds for MOD hardware only
+- [brummer10/GxPlugins.lv2](https://github.com/brummer10/GxPlugins.lv2) — the .deb holds a .tar.zst, which Nota can't unpack everywhere
 - [chaosprint/glicol](https://github.com/chaosprint/glicol) — the release is the language; its VST2 is an old Intel Mac test build
 - [Darkglass-Electronics/anagram-midi-control](https://github.com/Darkglass-Electronics/anagram-midi-control) — editor for one hardware unit
 - [davemollen/dm-LFO](https://github.com/davemollen/dm-LFO) — LV2 without an audio output, so Nota can't host it
