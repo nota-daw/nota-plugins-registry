@@ -1,0 +1,51 @@
+{
+  "id": "dm-graindelay",
+  "name": "dm-GrainDelay",
+  "developer": "Dave Mollen",
+  "description": "Granular delay.",
+  "repo": "https://github.com/davemollen/dm-GrainDelay",
+  "license": "GPL-3.0",
+  "kind": "effect",
+  "tags": [
+    "delay",
+    "granular"
+  ],
+  "provides": [
+    {
+      "format": "LV2",
+      "name": "dm-GrainDelay",
+      "id": "https://github.com/davemollen/dm-GrainDelay"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.1.0/dm-GrainDelay-ubuntu.zip",
+          "sha256": "96e205dbdd8304382a82f33613ad684627ecbd0ebf193fa5d45a32a39eddaea1",
+          "size": 921457,
+          "bundles": [
+            "dm-GrainDelay-ubuntu/dm-GrainDelay.lv2"
+          ]
+        },
+        "macos-universal": {
+          "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.1.0/dm-GrainDelay-macos.zip",
+          "sha256": "10e671cc80d9ed8b9a0ed47be600efe8c3d39b06bc7de7c10529c4f7b61ff936",
+          "size": 1068059,
+          "bundles": [
+            "dm-GrainDelay-macos/dm-GrainDelay.lv2"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.1.0/dm-GrainDelay-windows.zip",
+          "sha256": "e8fd1d2523d6e73370f2e47465d916eaa3d1841b185398b2cf3c6f0344f6dbe2",
+          "size": 826168,
+          "bundles": [
+            "dm-GrainDelay-windows/dm-GrainDelay.lv2"
+          ]
+        }
+      }
+    }
+  ]
+}

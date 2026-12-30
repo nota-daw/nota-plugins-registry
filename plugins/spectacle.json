@@ -1,0 +1,35 @@
+{
+  "id": "spectacle",
+  "name": "Spectacle",
+  "developer": "JP Cimalando",
+  "description": "Real-time graphical spectrum analyzer.",
+  "repo": "https://github.com/jpcima/spectacle",
+  "license": "ISC",
+  "kind": "effect",
+  "tags": [
+    "analyzer",
+    "spectrum"
+  ],
+  "provides": [
+    {
+      "format": "LV2",
+      "name": "Spectacle",
+      "id": "https://jpcima.sdf1.org/plugins/spectacle"
+    }
+  ],
+  "versions": [
+    {
+      "version": "2.0",
+      "assets": {
+        "windows-x64": {
+          "url": "https://github.com/jpcima/spectacle/releases/download/v2.0/spectacle-analyzer-v2.0-win64.zip",
+          "sha256": "9e7d10a955c60f0702b632e75b3c0c4d279bf9b061b4ca7a1ef70620c9bd1bc8",
+          "size": 3801499,
+          "bundles": [
+            "spectacle-analyzer-v2.0-win64/spectacle-analyzer.lv2"
+          ]
+        }
+      }
+    }
+  ]
+}

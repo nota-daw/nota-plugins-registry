@@ -1,0 +1,37 @@
+{
+  "id": "opnplug",
+  "name": "OPNplug",
+  "developer": "JP Cimalando",
+  "description": "FM synthesizer that emulates the Yamaha OPN2 sound chip.",
+  "repo": "https://github.com/jpcima/ADLplug",
+  "license": "BSL-1.0",
+  "kind": "instrument",
+  "tags": [
+    "synth",
+    "fm",
+    "opn2"
+  ],
+  "provides": [
+    {
+      "format": "LV2",
+      "name": "OPNplug",
+      "id": "https://github.com/jpcima/OPNplug"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.0.2",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/jpcima/ADLplug/releases/download/v1.0.2/opnplug_amd64.deb",
+          "sha256": "284fb7271dbdf399d3bc06464bf06726fa97554becfecf3b998615cf976e0fc6",
+          "size": 3876232,
+          "bundles": [
+            "usr/lib/lv2/OPNplug.lv2"
+          ]
+        }
+      }
+    }
+  ],
+  "assetPattern": "opnplug_*"
+}

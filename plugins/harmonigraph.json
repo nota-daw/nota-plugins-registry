@@ -1,0 +1,41 @@
+{
+  "id": "harmonigraph",
+  "name": "Harmonigraph",
+  "developer": "Yan Han",
+  "description": "Shows the notes and harmony of incoming MIDI and audio on a tonal grid. Comes with a tuning companion.",
+  "repo": "https://github.com/yan-h/harmonigraph",
+  "license": "GPL-3.0",
+  "kind": "effect",
+  "tags": [
+    "midi",
+    "visualizer",
+    "harmony"
+  ],
+  "provides": [
+    {
+      "format": "CLAP",
+      "name": "Harmonigraph",
+      "id": "com.yan-h.harmonigraph"
+    },
+    {
+      "format": "CLAP",
+      "name": "Harmonigraph Tune",
+      "id": "com.yan-h.harmonigraph-tune"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.6.1",
+      "assets": {
+        "macos-arm64": {
+          "url": "https://github.com/yan-h/harmonigraph/releases/download/v0.6.1/Harmonigraph-0.6.1-macOS-arm64.zip",
+          "sha256": "3f10dfe46fe6828ae6436fcae7aa97cad6091d365cfcf919b3900ec7afd2c919",
+          "size": 15988744,
+          "bundles": [
+            "Harmonigraph-0.6.1-macOS-arm64/Harmonigraph.clap"
+          ]
+        }
+      }
+    }
+  ]
+}

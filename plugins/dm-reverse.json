@@ -1,0 +1,51 @@
+{
+  "id": "dm-reverse",
+  "name": "dm-Reverse",
+  "developer": "Dave Mollen",
+  "description": "Reverse delay.",
+  "repo": "https://github.com/davemollen/dm-Reverse",
+  "license": "GPL-3.0",
+  "kind": "effect",
+  "tags": [
+    "delay",
+    "reverse"
+  ],
+  "provides": [
+    {
+      "format": "LV2",
+      "name": "dm-Reverse",
+      "id": "https://github.com/davemollen/dm-Reverse"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.0.8",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/davemollen/dm-Reverse/releases/download/v0.0.8/dm-Reverse-ubuntu.zip",
+          "sha256": "8af50022298346741b9fa8a557888f8439cb6575820bac6188d2610bbeaf2bc3",
+          "size": 923693,
+          "bundles": [
+            "dm-Reverse-ubuntu/dm-Reverse.lv2"
+          ]
+        },
+        "macos-universal": {
+          "url": "https://github.com/davemollen/dm-Reverse/releases/download/v0.0.8/dm-Reverse-macos.zip",
+          "sha256": "d4f0c96da17a25065a26e58f8e71f6749a7e8b33ceec72a400eca77db0c94a87",
+          "size": 1071593,
+          "bundles": [
+            "dm-Reverse-macos/dm-Reverse.lv2"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/davemollen/dm-Reverse/releases/download/v0.0.8/dm-Reverse-windows.zip",
+          "sha256": "7c49123c92bfdbd68f1437dce7a19777428d7315d253fb6aa2fd610399b3e8ed",
+          "size": 824297,
+          "bundles": [
+            "dm-Reverse-windows/dm-Reverse.lv2"
+          ]
+        }
+      }
+    }
+  ]
+}

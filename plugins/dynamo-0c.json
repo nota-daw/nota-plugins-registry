@@ -1,0 +1,34 @@
+{
+  "id": "dynamo-0c",
+  "name": "Dynamo 0C EQ",
+  "developer": "NL Sounds",
+  "description": "Console-style four-band parametric equalizer.",
+  "repo": "https://github.com/NiLace/Dynamo0C",
+  "license": "AGPL-3.0",
+  "kind": "effect",
+  "tags": [
+    "eq"
+  ],
+  "provides": [
+    {
+      "format": "LV2",
+      "name": "Dynamo 0C EQ",
+      "id": "https://github.com/NiLace/Dynamo-0C"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.5.0",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/NiLace/Dynamo0C/releases/download/v1.5.0/dynamo-0c.lv2.tar.gz",
+          "sha256": "18fe4b3b1ed22779fe23f9bcbf75db03872c5950b036fceb586da0bbfd6805ad",
+          "size": 884664,
+          "bundles": [
+            "dynamo-0c.lv2"
+          ]
+        }
+      }
+    }
+  ]
+}

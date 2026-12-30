@@ -1,0 +1,73 @@
+{
+  "id": "kapitonov-plugins-pack",
+  "name": "Kapitonov Plugins Pack",
+  "developer": "olegkapitonov",
+  "description": "Guitar effects: overdrive, distortion, fuzz, octaver, noise gate and an amp.",
+  "repo": "https://github.com/olegkapitonov/Kapitonov-Plugins-Pack",
+  "license": "GPL-3.0",
+  "kind": "bundle",
+  "tags": [
+    "guitar",
+    "amp",
+    "distortion"
+  ],
+  "notes": "On Linux it needs the FFTW 3 system library.",
+  "provides": [
+    {
+      "format": "LV2",
+      "name": "kpp_bluedream",
+      "id": "https://faustlv2.bitbucket.io/kpp_bluedream"
+    },
+    {
+      "format": "LV2",
+      "name": "kpp_deadgate",
+      "id": "https://faustlv2.bitbucket.io/kpp_deadgate"
+    },
+    {
+      "format": "LV2",
+      "name": "kpp_distruction",
+      "id": "https://faustlv2.bitbucket.io/kpp_distruction"
+    },
+    {
+      "format": "LV2",
+      "name": "kpp_fuzz",
+      "id": "https://faustlv2.bitbucket.io/kpp_fuzz"
+    },
+    {
+      "format": "LV2",
+      "name": "kpp_octaver",
+      "id": "https://faustlv2.bitbucket.io/kpp_octaver"
+    },
+    {
+      "format": "LV2",
+      "name": "kpp_single2humbucker",
+      "id": "https://faustlv2.bitbucket.io/kpp_single2humbucker"
+    },
+    {
+      "format": "LV2",
+      "name": "kpp_tubeAmp",
+      "id": "https://faustlv2.bitbucket.io/kpp_tubeamp"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.2.1",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/olegkapitonov/Kapitonov-Plugins-Pack/releases/download/1.2.1/KPP-1.2.1-binary-debian10.tar.bz2",
+          "sha256": "338564a2a63ddc28836b34a0f591e36b72e8248b79824ffcf03f87107727db95",
+          "size": 3839694,
+          "bundles": [
+            "KPP-1.2.1-binary-debian10/LV2/kpp_bluedream.lv2",
+            "KPP-1.2.1-binary-debian10/LV2/kpp_deadgate.lv2",
+            "KPP-1.2.1-binary-debian10/LV2/kpp_distruction.lv2",
+            "KPP-1.2.1-binary-debian10/LV2/kpp_fuzz.lv2",
+            "KPP-1.2.1-binary-debian10/LV2/kpp_octaver.lv2",
+            "KPP-1.2.1-binary-debian10/LV2/kpp_single2humbucker.lv2",
+            "KPP-1.2.1-binary-debian10/LV2/kpp_tubeamp.lv2"
+          ]
+        }
+      }
+    }
+  ]
+}

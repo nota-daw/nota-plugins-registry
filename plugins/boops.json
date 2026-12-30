@@ -1,0 +1,36 @@
+{
+  "id": "boops",
+  "name": "B.Oops",
+  "developer": "sjaehn",
+  "description": "Glitch effect sequencer with a pattern of effects per step.",
+  "repo": "https://github.com/sjaehn/BOops",
+  "license": "GPL-3.0",
+  "kind": "effect",
+  "tags": [
+    "glitch",
+    "sequencer"
+  ],
+  "notes": "On Linux it needs the libsndfile system library.",
+  "provides": [
+    {
+      "format": "LV2",
+      "name": "B.Oops",
+      "id": "https://www.jahnichen.de/plugins/lv2/BOops"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.8.2",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/sjaehn/BOops/releases/download/1.8.2/BOops-1.8.2-linux-amd64.lv2.tar.xz",
+          "sha256": "0ac4179cc0f467af264d2ce356a591f368f1af7d73689bf81caff27f08298637",
+          "size": 1296568,
+          "bundles": [
+            "BOops.lv2"
+          ]
+        }
+      }
+    }
+  ]
+}

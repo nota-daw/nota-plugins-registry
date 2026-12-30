@@ -1,0 +1,35 @@
+{
+  "id": "three-osc",
+  "name": "Three Osc",
+  "developer": "Madadog",
+  "description": "Three-oscillator synthesizer modeled on LMMS's Triple Oscillator, with more features.",
+  "repo": "https://github.com/Madadog/three_osc",
+  "license": "GPL-3.0",
+  "kind": "instrument",
+  "tags": [
+    "synth",
+    "subtractive"
+  ],
+  "provides": [
+    {
+      "format": "LV2",
+      "name": "Three Osc",
+      "id": "https://github.com/Madadog/three_osc"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.2.0",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/Madadog/three_osc/releases/download/v0.2.0/three_osc-v0.2.0-linux-x86_64.lv2.tar.gz",
+          "sha256": "aac378f358bd05fb6691997ea62bff46c4306ab642e485938227f17275e2b5be",
+          "size": 956321,
+          "bundles": [
+            "three_osc.lv2"
+          ]
+        }
+      }
+    }
+  ]
+}

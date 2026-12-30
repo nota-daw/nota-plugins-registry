@@ -1,9 +1,9 @@
 # Reviewed candidates
 
 Repositories checked for the registry that are **not** listed yet, and why. Re-check one with
-`python3 scripts/add.py owner/repo` when its situation changes (a license file, a VST3 archive, a stable release).
+`python3 scripts/add.py owner/repo` when its situation changes (a license file, an archive in a hosted format, a stable release).
 
-## No OSI license detected (111)
+## No OSI license detected (110)
 
 - [akustikrausch/FXChainPlayer-Releases](https://github.com/akustikrausch/FXChainPlayer-Releases) — None
 - [ameyakakade/drummock](https://github.com/ameyakakade/drummock) — None
@@ -31,7 +31,6 @@ Repositories checked for the registry that are **not** listed yet, and why. Re-c
 - [Hornfisk/autokit](https://github.com/Hornfisk/autokit) — None
 - [hotwatermorning/Vst3SampleHost](https://github.com/hotwatermorning/Vst3SampleHost) — NOASSERTION
 - [innermost47/ai-dj](https://github.com/innermost47/ai-dj) — NOASSERTION
-- [jpcima/ADLplug](https://github.com/jpcima/ADLplug) — BSL-1.0
 - [jpcima/string-machine](https://github.com/jpcima/string-machine) — BSL-1.0
 - [jthorborg/signalizer](https://github.com/jthorborg/signalizer) — None
 - [juandagilc/Audio-Effects](https://github.com/juandagilc/Audio-Effects) — None
@@ -117,45 +116,29 @@ Repositories checked for the registry that are **not** listed yet, and why. Re-c
 - [GareBear99/WURP_Toxic-Motion-Engine_JUCE](https://github.com/GareBear99/WURP_Toxic-Motion-Engine_JUCE) — None; no release either
 - [GareBear99/XyloCore](https://github.com/GareBear99/XyloCore) — None; no release either
 
-## No VST3 in the release archives (58)
+## No VST3 in the release archives (39)
 
 - [alexanderwanyoike/vibez](https://github.com/alexanderwanyoike/vibez) — CLAP/LV2/VST2 only, or installer
 - [alexwest1981/sonix](https://github.com/alexwest1981/sonix) — CLAP/LV2/VST2 only, or installer
 - [amsynth/amsynth](https://github.com/amsynth/amsynth) — CLAP/LV2/VST2 only, or installer
 - [anthonyalfimov/Multi-Device-Player](https://github.com/anthonyalfimov/Multi-Device-Player) — CLAP/LV2/VST2 only, or installer
-- [artfwo/andes](https://github.com/artfwo/andes) — CLAP/LV2/VST2 only, or installer
 - [atsushieno/uapmd](https://github.com/atsushieno/uapmd) — CLAP/LV2/VST2 only, or installer
 - [bitgapp/eqMac](https://github.com/bitgapp/eqMac) — CLAP/LV2/VST2 only, or installer
-- [brummer10/Ratatouille.lv2](https://github.com/brummer10/Ratatouille.lv2) — CLAP/LV2/VST2 only, or installer
-- [bsutherland/JuceOPLVSTi](https://github.com/bsutherland/JuceOPLVSTi) — CLAP/LV2/VST2 only, or installer
 - [CaYatur/SoundVisualizer](https://github.com/CaYatur/SoundVisualizer) — CLAP/LV2/VST2 only, or installer
 - [christofmuc/KnobKraft-orm](https://github.com/christofmuc/KnobKraft-orm) — CLAP/LV2/VST2 only, or installer
-- [clearly-broken-software/ninjas2](https://github.com/clearly-broken-software/ninjas2) — CLAP/LV2/VST2 only, or installer
 - [Conceptual-Machines/magda-core](https://github.com/Conceptual-Machines/magda-core) — CLAP/LV2/VST2 only, or installer
 - [consint/Panacea](https://github.com/consint/Panacea) — CLAP/LV2/VST2 only, or installer
-- [Darkglass-Electronics/anagram-midi-control](https://github.com/Darkglass-Electronics/anagram-midi-control) — CLAP/LV2/VST2 only, or installer
-- [davemollen/dm-GrainDelay](https://github.com/davemollen/dm-GrainDelay) — CLAP/LV2/VST2 only, or installer
-- [davemollen/dm-LFO](https://github.com/davemollen/dm-LFO) — CLAP/LV2/VST2 only, or installer
-- [davemollen/dm-Octaver](https://github.com/davemollen/dm-Octaver) — CLAP/LV2/VST2 only, or installer
-- [davemollen/dm-Reverse](https://github.com/davemollen/dm-Reverse) — CLAP/LV2/VST2 only, or installer
 - [Diversiam90815/TheOrchestra](https://github.com/Diversiam90815/TheOrchestra) — CLAP/LV2/VST2 only, or installer
 - [DropSnorz/OwlPlug](https://github.com/DropSnorz/OwlPlug) — CLAP/LV2/VST2 only, or installer
-- [DropSnorz/wobbleizer](https://github.com/DropSnorz/wobbleizer) — CLAP/LV2/VST2 only, or installer
 - [fake-industries/fuzzball](https://github.com/fake-industries/fuzzball) — CLAP/LV2/VST2 only, or installer
 - [fiverecords/SuperTimecodeConverter](https://github.com/fiverecords/SuperTimecodeConverter) — CLAP/LV2/VST2 only, or installer
 - [Frieve-A/effetune](https://github.com/Frieve-A/effetune) — CLAP/LV2/VST2 only, or installer
 - [glenwrhodes/OpenDaw](https://github.com/glenwrhodes/OpenDaw) — CLAP/LV2/VST2 only, or installer
-- [greatest-ape/OctaSine](https://github.com/greatest-ape/OctaSine) — CLAP/LV2/VST2 only, or installer
-- [hannesbraun/airwindows-lv2](https://github.com/hannesbraun/airwindows-lv2) — CLAP/LV2/VST2 only, or installer
-- [johnnovak/Nuked-SC55-CLAP](https://github.com/johnnovak/Nuked-SC55-CLAP) — CLAP/LV2/VST2 only, or installer
-- [jpcima/spectacle](https://github.com/jpcima/spectacle) — CLAP/LV2/VST2 only, or installer
-- [jpcima/stone-phaser](https://github.com/jpcima/stone-phaser) — CLAP/LV2/VST2 only, or installer
 - [LMMS/lmms](https://github.com/LMMS/lmms) — CLAP/LV2/VST2 only, or installer
 - [mattanikiej/bamboo-forest-ghost-chorus](https://github.com/mattanikiej/bamboo-forest-ghost-chorus) — CLAP/LV2/VST2 only, or installer
 - [mattanikiej/pandamonium-fuzz](https://github.com/mattanikiej/pandamonium-fuzz) — CLAP/LV2/VST2 only, or installer
 - [mattanikiej/party-panda-univibe](https://github.com/mattanikiej/party-panda-univibe) — CLAP/LV2/VST2 only, or installer
 - [MeijisIrlnd/Transfer](https://github.com/MeijisIrlnd/Transfer) — CLAP/LV2/VST2 only, or installer
-- [mikeoliphant/neural-amp-modeler-lv2](https://github.com/mikeoliphant/neural-amp-modeler-lv2) — CLAP/LV2/VST2 only, or installer
 - [monocasual/giada](https://github.com/monocasual/giada) — CLAP/LV2/VST2 only, or installer
 - [Musicoll/Kiwi](https://github.com/Musicoll/Kiwi) — CLAP/LV2/VST2 only, or installer
 - [mzuther/K-Meter](https://github.com/mzuther/K-Meter) — CLAP/LV2/VST2 only, or installer
@@ -171,11 +154,8 @@ Repositories checked for the registry that are **not** listed yet, and why. Re-c
 - [studiorack/studiorack-app](https://github.com/studiorack/studiorack-app) — CLAP/LV2/VST2 only, or installer
 - [swesterfeld/spectmorph](https://github.com/swesterfeld/spectmorph) — CLAP/LV2/VST2 only, or installer
 - [the-synister/the-source](https://github.com/the-synister/the-source) — CLAP/LV2/VST2 only, or installer
-- [valsteen/note_effects_vst](https://github.com/valsteen/note_effects_vst) — CLAP/LV2/VST2 only, or installer
-- [wolf-plugins/wolf-spectrum](https://github.com/wolf-plugins/wolf-spectrum) — CLAP/LV2/VST2 only, or installer
 - [zynaddsubfx/zynaddsubfx](https://github.com/zynaddsubfx/zynaddsubfx) — CLAP/LV2/VST2 only, or installer
 - [mikeoliphant/stompbox](https://github.com/mikeoliphant/stompbox) — no VST3 bundle inside
-- [synthesis/ftmsynth](https://github.com/synthesis/ftmsynth) — no VST3 bundle inside
 - [enummusic/allpassphase](https://github.com/enummusic/allpassphase) — VST2 only (.dll/.vst); no license file either
 
 ## Pre-releases only (88)
@@ -269,7 +249,7 @@ Repositories checked for the registry that are **not** listed yet, and why. Re-c
 - [webprofusion/soundshed-guitar](https://github.com/webprofusion/soundshed-guitar)
 - [Planetary-Records/air-synth](https://github.com/Planetary-Records/air-synth) — early alpha, Windows VST3 only
 
-## Installers only (23)
+## Installers only (22)
 
 - [acendan/zerochecker](https://github.com/acendan/zerochecker) — .exe/.msi
 - [Ankalot/Bifractalizer](https://github.com/Ankalot/Bifractalizer) — .exe/.msi
@@ -289,7 +269,6 @@ Repositories checked for the registry that are **not** listed yet, and why. Re-c
 - [philipz794/MicVST](https://github.com/philipz794/MicVST) — .exe/.msi
 - [psemiletov/drumlabooh](https://github.com/psemiletov/drumlabooh) — .exe/.msi
 - [surge-synthesizer/surge-rack](https://github.com/surge-synthesizer/surge-rack) — .exe/.msi
-- [tesserato/PianoForte](https://github.com/tesserato/PianoForte) — .exe/.msi
 - [vihdzp/colimiter](https://github.com/vihdzp/colimiter) — .exe/.msi
 - [Vybecode-LTD/stripkit](https://github.com/Vybecode-LTD/stripkit) — .exe/.msi
 - [waddafunk/Oscilloscope](https://github.com/waddafunk/Oscilloscope) — .exe/.msi
@@ -302,7 +281,7 @@ Repositories checked for the registry that are **not** listed yet, and why. Re-c
 - [Kanebos9/BASAMAK](https://github.com/Kanebos9/BASAMAK) — BASAMAK-1.6.0-Linux.zip, BASAMAK-1.6.0-macOS.zip, BASAMAK-1.6.0-Windows.zip
 - [VASTDynamics/Vaporizer2](https://github.com/VASTDynamics/Vaporizer2) — Vaporizer2_installer_OSX64_3.5.0.zip, Vaporizer2_installer_win_3.5.0.zip
 
-## Curated out (57)
+## Curated out (56)
 
 Templates, games, hardware-specific editors, and plugins that need an external app, server or API.
 
@@ -317,7 +296,6 @@ Templates, games, hardware-specific editors, and plugins that need an external a
 - [christofmuc/JammerNetz](https://github.com/christofmuc/JammerNetz) — needs its server
 - [directmusic/DoomVST](https://github.com/directmusic/DoomVST) — a game, not an audio tool
 - [gmoican/DistortionDesigner](https://github.com/gmoican/DistortionDesigner) — developer tool
-- [gopher-atz/64klang](https://github.com/gopher-atz/64klang) — pre-release; needs SSE4.1, so no Apple silicon
 - [k1ln/VibePlugin](https://github.com/k1ln/VibePlugin) — needs a Claude API key
 - [KaiDrange/ECMapper](https://github.com/KaiDrange/ECMapper) — Eigenharp-only
 - [LiveTrack-X/DirectPipe](https://github.com/LiveTrack-X/DirectPipe) — companion to a host app
@@ -380,7 +358,7 @@ The same plugin is listed already: its VST3 name or its repo.
 - [martindylan/granola](https://github.com/martindylan/granola) — duplicate of camomile (provides 'Camomile')
 - [erosmarcello/the-kiss-of-shame-rev2](https://github.com/erosmarcello/the-kiss-of-shame-rev2) — duplicate of thekissofshame (provides 'The Kiss Of Shame')
 
-## Release has no archive for macOS/Windows/Linux (221)
+## Release has no archive for macOS/Windows/Linux (217)
 
 Mostly libraries, apps or plugins that publish no binaries.
 
@@ -389,7 +367,6 @@ Mostly libraries, apps or plugins that publish no binaries.
 - [AkiyukiOkayasu/preceding_note_blocker](https://github.com/AkiyukiOkayasu/preceding_note_blocker)
 - [AlexW00/clockwork](https://github.com/AlexW00/clockwork)
 - [andDevW/AEQ](https://github.com/andDevW/AEQ)
-- [antonok-edm/ampli-Fe](https://github.com/antonok-edm/ampli-Fe)
 - [atkAudio/PluginForObsRelease](https://github.com/atkAudio/PluginForObsRelease)
 - [atsushieno/aap-core](https://github.com/atsushieno/aap-core)
 - [atsushieno/aap-juce-vital](https://github.com/atsushieno/aap-juce-vital)
@@ -505,7 +482,6 @@ Mostly libraries, apps or plugins that publish no binaries.
 - [pongasoft/jamba](https://github.com/pongasoft/jamba)
 - [pongasoft/jamba-sample-gain](https://github.com/pongasoft/jamba-sample-gain)
 - [Princeton-CDH/bitKlavier](https://github.com/Princeton-CDH/bitKlavier)
-- [qbroquetas/IV-XDelay](https://github.com/qbroquetas/IV-XDelay)
 - [Quefumas/gensound](https://github.com/Quefumas/gensound)
 - [QVbDev/quantumVerb](https://github.com/QVbDev/quantumVerb)
 - [RealAlexZ/MultiMeter](https://github.com/RealAlexZ/MultiMeter)
@@ -548,7 +524,6 @@ Mostly libraries, apps or plugins that publish no binaries.
 - [toxyl/sonica-bundle](https://github.com/toxyl/sonica-bundle)
 - [Tracktion/tracktion_engine](https://github.com/Tracktion/tracktion_engine)
 - [usdivad/Melodrumatic](https://github.com/usdivad/Melodrumatic)
-- [ValdemarOrn/CloudSeed](https://github.com/ValdemarOrn/CloudSeed)
 - [vgorloff/VST3NetSend](https://github.com/vgorloff/VST3NetSend)
 - [Wasted-Audio/wstd-dl3y](https://github.com/Wasted-Audio/wstd-dl3y)
 - [wheatBread1306/Dispenser](https://github.com/wheatBread1306/Dispenser)
@@ -573,7 +548,6 @@ Mostly libraries, apps or plugins that publish no binaries.
 - [juansetarros/breakdowner](https://github.com/juansetarros/breakdowner)
 - [lluisestape-upc/synth1.0](https://github.com/lluisestape-upc/synth1.0)
 - [lsp-plugins/lsp-plugins](https://github.com/lsp-plugins/lsp-plugins)
-- [michaelhurst97/noizier](https://github.com/michaelhurst97/noizier)
 - [mrmatch246/midistrummer](https://github.com/mrmatch246/midistrummer)
 - [mrugalla/adsr](https://github.com/mrugalla/adsr)
 - [mrugalla/manta](https://github.com/mrugalla/manta)
@@ -605,3 +579,25 @@ Mostly libraries, apps or plugins that publish no binaries.
 - [GareBear99/MixMaid](https://github.com/GareBear99/MixMaid) — tags only, no published release
 - [GareBear99/MultiMaid](https://github.com/GareBear99/MultiMaid) — tags only, no published release
 - [GareBear99/SpaceMaid](https://github.com/GareBear99/SpaceMaid) — tags only, no published release
+
+## CLAP, LV2 or VST2 that Nota can't use (19)
+
+- [AidaDSP/aidadsp-lv2](https://github.com/AidaDSP/aidadsp-lv2) — LV2 builds for MOD hardware only
+- [chaosprint/glicol](https://github.com/chaosprint/glicol) — the release is the language; its VST2 is an old Intel Mac test build
+- [Darkglass-Electronics/anagram-midi-control](https://github.com/Darkglass-Electronics/anagram-midi-control) — editor for one hardware unit
+- [davemollen/dm-LFO](https://github.com/davemollen/dm-LFO) — LV2 without an audio output, so Nota can't host it
+- [falkTX/JackAss](https://github.com/falkTX/JackAss) — VST2; only bridges MIDI to a JACK server
+- [gopher-atz/64klang](https://github.com/gopher-atz/64klang) — VST2 that needs its companion DLLs next to it
+- [GreasyCratez/HyperNova](https://github.com/GreasyCratez/HyperNova) — VST2; needs EPROM images of the original synth
+- [johnnovak/Nuked-SC55-CLAP](https://github.com/johnnovak/Nuked-SC55-CLAP) — CLAP; silent without the Roland SC-55 ROMs, which can't be shipped
+- [JoshuaPostel/DeepGliss](https://github.com/JoshuaPostel/DeepGliss) — VST2 that only sends MIDI, which Nota's VST2 host doesn't take from a plugin
+- [minexew/LostTech](https://github.com/minexew/LostTech) — VST2, 32-bit only
+- [pongasoft/vst24-hello-world](https://github.com/pongasoft/vst24-hello-world) — VST2 example project
+- [qbroquetas/IV-XDelay](https://github.com/qbroquetas/IV-XDelay) — VST2 in one 244 MB archive; not checked further
+- [riban-bw/lv2-plugins](https://github.com/riban-bw/lv2-plugins) — LV2, MIDI only: no audio output, so Nota can't host them
+- [ryoooo/gt2midi](https://github.com/ryoooo/gt2midi) — CLAP that needs onnxruntime.dll next to it
+- [sjaehn/BSchaffl](https://github.com/sjaehn/BSchaffl) — LV2, MIDI only: no audio output, so Nota can't host it
+- [sjaehn/BSEQuencer](https://github.com/sjaehn/BSEQuencer) — LV2, MIDI only: no audio output, so Nota can't host it
+- [SrMouraSilva/plugins-lv2](https://github.com/SrMouraSilva/plugins-lv2) — LV2; rolling releases tagged by date and commit
+- [ValdemarOrn/CloudSeed](https://github.com/ValdemarOrn/CloudSeed) — VST2 that needs a folder of .NET libraries next to it
+- [valsteen/note_effects_vst](https://github.com/valsteen/note_effects_vst) — VST2s that only send MIDI, which Nota's VST2 host doesn't take from a plugin

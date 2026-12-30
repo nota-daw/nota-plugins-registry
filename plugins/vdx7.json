@@ -1,0 +1,37 @@
+{
+  "id": "vdx7",
+  "name": "VDX7",
+  "developer": "Charles",
+  "description": "Bit-accurate emulation of the Yamaha DX7 synthesizer.",
+  "repo": "https://github.com/chiaccona/VDX7",
+  "license": "GPL-3.0",
+  "kind": "instrument",
+  "tags": [
+    "synth",
+    "fm",
+    "dx7"
+  ],
+  "notes": "On Linux it needs the libsamplerate and libXpm system libraries.",
+  "provides": [
+    {
+      "format": "LV2",
+      "name": "VDX7",
+      "id": "urn:chiaccona:vdx7"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.0",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/chiaccona/VDX7/releases/download/V1.0/vdx7_1.0_linux_x86_64.tgz",
+          "sha256": "a79ad582352d39a3678a1622a6c8303516ce108bc3a4b4ed43021a0d181a495f",
+          "size": 398566,
+          "bundles": [
+            "vdx7_1.0_linux_x86_64/vdx7.lv2"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "fluida",
+  "name": "Fluida",
+  "developer": "Hermann",
+  "description": "SoundFont player built on FluidSynth.",
+  "repo": "https://github.com/brummer10/Fluida.lv2",
+  "license": "GPL-2.0",
+  "kind": "instrument",
+  "tags": [
+    "sampler",
+    "soundfont"
+  ],
+  "notes": "Needs SoundFont files, which are a separate download.",
+  "provides": [
+    {
+      "format": "LV2",
+      "name": "Fluida",
+      "id": "https://github.com/brummer10/Fluida.lv2"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.9.6",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/brummer10/Fluida.lv2/releases/download/v0.9.6/Fluida.lv2-v0.9.6-linux-x86_64.tar.xz",
+          "sha256": "dc04fb019fdb824a541dfe0cab2807f4116af06c8ebf67198a98345ef08c0315",
+          "size": 2048968,
+          "bundles": [
+            "Fluida.lv2-v0.9.6/Fluida.lv2"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/brummer10/Fluida.lv2/releases/download/v0.9.6/Fluida.lv2-v0.9.6-win64.zip",
+          "sha256": "5ce2ba66e618a33f4935a57b043eda6bb0b6c390656e02afbf5e85a016c5cf7f",
+          "size": 2676262,
+          "bundles": [
+            "Fluida.lv2-v0.9.6/Fluida.lv2"
+          ]
+        }
+      }
+    }
+  ]
+}

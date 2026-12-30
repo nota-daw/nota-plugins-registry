@@ -1,0 +1,51 @@
+{
+  "id": "sointu",
+  "name": "Sointu",
+  "developer": "Veikko Sariola",
+  "description": "Modular software synthesizer made for tiny 4k intros, with a built-in tracker.",
+  "repo": "https://github.com/vsariola/sointu",
+  "license": "MIT",
+  "kind": "instrument",
+  "tags": [
+    "synth",
+    "modular",
+    "tracker"
+  ],
+  "provides": [
+    {
+      "format": "VST2",
+      "name": "Sointu"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.6.0",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/vsariola/sointu/releases/download/v0.6.0/sointu-Linux.zip",
+          "sha256": "e4695c5ef953991f37e42a65b95fd0da496cf8155e3cb45208b070a013dbbbcb",
+          "size": 26836672,
+          "bundles": [
+            "sointu-Linux/sointu-vsti.so"
+          ]
+        },
+        "macos-arm64": {
+          "url": "https://github.com/vsariola/sointu/releases/download/v0.6.0/sointu-macOS.zip",
+          "sha256": "0540ed1f1cb912b8192b6c2b750eff002c863d5bda8a5d538ae8ec6a0eb46054",
+          "size": 20711925,
+          "bundles": [
+            "sointu-macOS/sointu-vsti.vst"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/vsariola/sointu/releases/download/v0.6.0/sointu-Windows.zip",
+          "sha256": "b6ef552d27acbc3b5059fa40624f2706cd94c047947ff55076bd5a0c27d4e667",
+          "size": 26436153,
+          "bundles": [
+            "sointu-Windows/sointu-vsti.dll"
+          ]
+        }
+      }
+    }
+  ]
+}

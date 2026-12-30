@@ -1,0 +1,34 @@
+{
+  "id": "ftmsynth",
+  "name": "FTMSynth",
+  "developer": "Synthesis",
+  "description": "Physical modeling synthesizer for strings, membranes and other vibrating shapes, with visualization.",
+  "repo": "https://github.com/Synthesis/FTMSynth",
+  "license": "AGPL-3.0",
+  "kind": "instrument",
+  "tags": [
+    "synth",
+    "physical-modeling"
+  ],
+  "provides": [
+    {
+      "format": "VST2",
+      "name": "FTMSynth"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "assets": {
+        "windows-x64": {
+          "url": "https://github.com/Synthesis/FTMSynth/releases/download/v1.0.0/FTMSynth_win-x64-vst2.zip",
+          "sha256": "6494c5625f2fccc2c11adc1fbdb7559b36260c41ef0a2bb4084d57b8816920a3",
+          "size": 3167069,
+          "bundles": [
+            "FTMSynth.dll"
+          ]
+        }
+      }
+    }
+  ]
+}

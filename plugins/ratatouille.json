@@ -1,0 +1,53 @@
+{
+  "id": "ratatouille",
+  "name": "Ratatouille",
+  "developer": "Hermann",
+  "description": "Loads and mixes two neural amp models and two impulse responses.",
+  "repo": "https://github.com/brummer10/Ratatouille.lv2",
+  "license": "BSD-3-Clause",
+  "kind": "effect",
+  "tags": [
+    "guitar",
+    "amp",
+    "neural"
+  ],
+  "notes": "Needs neural model files (.nam or similar), which are a separate download.",
+  "provides": [
+    {
+      "format": "LV2",
+      "name": "Ratatouille",
+      "id": "urn:brummer:ratatouille"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.9.12",
+      "assets": {
+        "linux-arm64": {
+          "url": "https://github.com/brummer10/Ratatouille.lv2/releases/download/v0.9.12/Ratatouille.lv2-v0.9.12-linux-arm64.tar.xz",
+          "sha256": "9eba7b230e0258e83571ba377ac940b621cf1e9f1d38061047cc27ebf7f609b6",
+          "size": 2505780,
+          "bundles": [
+            "Ratatouille.lv2-v0.9.12/Ratatouille.lv2"
+          ]
+        },
+        "linux-x64": {
+          "url": "https://github.com/brummer10/Ratatouille.lv2/releases/download/v0.9.12/Ratatouille.lv2-v0.9.12-linux-x86_64.tar.xz",
+          "sha256": "134a0cbd7de8537e68e9d5e0855567d3a4fc53036da75c8efe2ea8ea8aad22b3",
+          "size": 2792832,
+          "bundles": [
+            "Ratatouille.lv2-v0.9.12/Ratatouille.lv2"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/brummer10/Ratatouille.lv2/releases/download/v0.9.12/Ratatouille.lv2-v0.9.12-win64.zip",
+          "sha256": "7f555e90f4bcce18e2a8a442f8099ad73dcccbbd4c88331c716065db870b520c",
+          "size": 3370427,
+          "bundles": [
+            "Ratatouille.lv2-v0.9.12/Ratatouille.lv2"
+          ]
+        }
+      }
+    }
+  ]
+}

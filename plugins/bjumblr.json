@@ -1,0 +1,36 @@
+{
+  "id": "bjumblr",
+  "name": "B.Jumblr",
+  "developer": "sjaehn",
+  "description": "Re-sequences incoming audio by a pattern.",
+  "repo": "https://github.com/sjaehn/BJumblr",
+  "license": "GPL-3.0",
+  "kind": "effect",
+  "tags": [
+    "glitch",
+    "sequencer"
+  ],
+  "notes": "On Linux it needs the libsndfile system library.",
+  "provides": [
+    {
+      "format": "LV2",
+      "name": "B.Jumblr",
+      "id": "https://www.jahnichen.de/plugins/lv2/BJumblr"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.6.8",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/sjaehn/BJumblr/releases/download/1.6.8/BJumblr-1.6.8-linux-amd64.lv2.tar.xz",
+          "sha256": "41b5f50732dae3aa203d6d9a40d064c17b7beb28d8b76c742cba6c2e929b0f36",
+          "size": 561820,
+          "bundles": [
+            "BJumblr.lv2"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "liquidsfz",
+  "name": "liquidsfz",
+  "developer": "Stefan Westerfeld",
+  "description": "Plays SFZ sample instruments.",
+  "repo": "https://github.com/swesterfeld/liquidsfz",
+  "license": "MPL-2.0",
+  "kind": "instrument",
+  "tags": [
+    "sampler",
+    "sfz"
+  ],
+  "notes": "Needs SFZ instrument files, which are a separate download.",
+  "provides": [
+    {
+      "format": "LV2",
+      "name": "liquidsfz",
+      "id": "http://spectmorph.org/plugins/liquidsfz"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.4.2",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/swesterfeld/liquidsfz/releases/download/0.4.2/liquidsfz-0.4.2-x86_64.tar.gz",
+          "sha256": "aace26ada2fa0506056a401412d5cc75c9930977bd8f38b3b7199c57fbfe82a0",
+          "size": 8487723,
+          "bundles": [
+            "liquidsfz.lv2"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -2,9 +2,13 @@
 
 The list of open-source plugins that [Nota](https://github.com/nota-daw/nota) can download and install
 from **Preferences → Get Plug-ins**. Each plugin is one JSON manifest in [`plugins/`](plugins). CI turns them
-into a single `index.json`, published on GitHub Pages:
+into two index files, published on GitHub Pages:
 
-    https://nota-daw.github.io/nota-plugins-registry/index.json
+    https://nota-daw.github.io/nota-plugins-registry/index.json      VST3 only (schema 1)
+    https://nota-daw.github.io/nota-plugins-registry/index-2.json    all formats (schema 2)
+
+Nota up to 0.64 reads `index.json` and installs everything in it into its VST3 folder, so CLAP, LV2 and VST2
+plugins are published only in `index-2.json`.
 
 Nota downloads only this file, not the GitHub API, so there are no rate limits. It then fetches the
 chosen release asset straight from the plugin's own GitHub release and checks its size and sha256
@@ -13,7 +17,12 @@ against the manifest before unpacking it.
 ## What gets in
 
 - **Open source.** An OSI-approved license (see `LICENSES` in [`scripts/registry.py`](scripts/registry.py)) and a public GitHub repository.
-- **VST3.** Nota hosts VST3 on every platform (AU on macOS comes from the system, not from here).
+- **VST3, CLAP, LV2 or VST2.** Nota hosts all four on every platform (AU on macOS comes from the system, not from
+  here). A manifest installs one format. When a project ships several, take VST3, then the one that covers the
+  most platforms.
+- **Loadable in Nota.** An audio output is required, so MIDI-only plugins stay out, and an LV2 may only require
+  the features Nota offers (see [`scripts/lv2.py`](scripts/lv2.py)). The plugin must not need extra files next to
+  its bundle, because only the bundles are installed.
 - **An archive, not an installer.** Nota unpacks `.zip`, `.tar.*`, `.dmg`, `.pkg` (macOS, payload only via
   `pkgutil --expand-full`, so install scripts never run) and `.deb`. It never runs `.exe`/`.msi` installers. A
   platform that only ships an installer is left out of that plugin's `assets`.
@@ -38,7 +47,8 @@ against the manifest before unpacking it.
   "tags": ["synth", "fm"],
   "notes": "…",                          // optional caveat shown in Nota (≤ 200 chars)
   "provides": [                          // plugin names exactly as Nota's plugin scan reports them;
-    { "format": "VST3", "name": "Dexed" } //   used to offer the install when a project needs one
+    { "format": "VST3", "name": "Dexed" } //   used to offer the install when a project needs one.
+                                         //   CLAP and LV2 also need "id": the CLAP id or the LV2 URI
   ],
   "versions": [                          // newest first; Nota installs versions[0]
     {
@@ -50,7 +60,8 @@ against the manifest before unpacking it.
           "size": 16939688,
           "archive": "zip",              // optional; inferred from the URL's extension
           "inner": "Foo.pkg",            // optional: nested archive to unpack too (a .pkg inside a .dmg)
-          "bundles": ["Dexed.vst3"]      // .vst3 paths inside the (inner) archive
+          "bundles": ["Dexed.vst3"]      // paths inside the (inner) archive: .vst3, .clap or .lv2;
+                                         //   for VST2 .vst (macOS), .dll (Windows), .so (Linux)
         }
       }
     }
@@ -81,6 +92,18 @@ Descriptions are copied from the repo, so give them an edit before the PR. Keep 
 sentence case, with no format lists and no "free!". Repos that were checked and left out, and why, are in
 [CANDIDATES.md](CANDIDATES.md).
 
+**CLAP, LV2 and VST2.** `add_format.py` does the same for the other formats, without running any plugin code:
+
+```sh
+python3 scripts/add_format.py LV2 owner/repo
+python3 scripts/add_format.py CLAP owner/repo --plugin "Foo=com.example.foo" --kind instrument
+python3 scripts/add_format.py VST2 owner/repo --plugin "Foo" --kind effect
+```
+
+LV2 names and URIs come from the bundle's own metadata. CLAP and VST2 keep theirs in the binary, so look them up in
+the plugin's source and pass them with `--plugin`; the script checks that the binaries contain them. To update a
+listed plugin, run it again without `--plugin`.
+
 **No duplicates.** One plugin has one manifest. `add.py` updates the existing manifest when the repo is already
 listed, as `repo` or as `releases`, also under its old name after a rename or transfer. It skips a fork of a listed
 repo, and a repo whose scanned VST3 names another manifest already provides (a mirror, or a second implementation
@@ -106,7 +129,7 @@ python3 scripts/add.py --from-file oas-repos.txt --jobs 6 --report oas-report.js
 ```
 
 By hand: `inspect` downloads an asset and prints its size, sha256 and the `.vst3` bundles inside. If it finds
-none, it lists nested archives to retry with `--inner`:
+none, it lists nested archives to retry with `--inner`. For another format add `--format CLAP`, `LV2` or `VST2`:
 
 ```sh
 python3 scripts/registry.py inspect https://github.com/…/releases/download/v1.0/Foo-macOS.dmg

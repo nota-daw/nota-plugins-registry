@@ -1,0 +1,253 @@
+{
+  "id": "openrig-fx",
+  "name": "OpenRig FX",
+  "developer": "Guillaume GRABÉ",
+  "description": "Guitar effects: echo, plate reverb, EQ, drives, dynamics, pitch and glitch.",
+  "homepage": "https://openrig.eu/fx",
+  "repo": "https://github.com/Siryu6/openrig-fx",
+  "license": "GPL-3.0",
+  "kind": "bundle",
+  "tags": [
+    "guitar",
+    "reverb",
+    "distortion"
+  ],
+  "provides": [
+    {
+      "format": "LV2",
+      "name": "OR Black Dist",
+      "id": "https://openrig.eu/plugins/black-dist"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Chorus",
+      "id": "https://openrig.eu/plugins/chorus"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Chorus Stereo",
+      "id": "https://openrig.eu/plugins/chorus-stereo"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Comp",
+      "id": "https://openrig.eu/plugins/comp"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Drive",
+      "id": "https://openrig.eu/plugins/drive"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Drop",
+      "id": "https://openrig.eu/plugins/drop"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Echo",
+      "id": "https://openrig.eu/plugins/echo"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Echo Stereo",
+      "id": "https://openrig.eu/plugins/echo-stereo"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Envelope Filter",
+      "id": "https://openrig.eu/plugins/envelope-filter"
+    },
+    {
+      "format": "LV2",
+      "name": "OR EQ",
+      "id": "https://openrig.eu/plugins/eq"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Flanger",
+      "id": "https://openrig.eu/plugins/flanger"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Flanger Stereo",
+      "id": "https://openrig.eu/plugins/flanger-stereo"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Freeze",
+      "id": "https://openrig.eu/plugins/freeze"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Gate",
+      "id": "https://openrig.eu/plugins/gate"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Graphic EQ",
+      "id": "https://openrig.eu/plugins/graphic-eq"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Green Drive",
+      "id": "https://openrig.eu/plugins/green-drive"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Hall",
+      "id": "https://openrig.eu/plugins/hall"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Harmonizer",
+      "id": "https://openrig.eu/plugins/harmonizer"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Octaver",
+      "id": "https://openrig.eu/plugins/octaver"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Phaser",
+      "id": "https://openrig.eu/plugins/phaser"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Phaser Stereo",
+      "id": "https://openrig.eu/plugins/phaser-stereo"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Plate",
+      "id": "https://openrig.eu/plugins/plate"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Rotary",
+      "id": "https://openrig.eu/plugins/rotary"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Shimmer",
+      "id": "https://openrig.eu/plugins/shimmer"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Splinter",
+      "id": "https://openrig.eu/plugins/splinter"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Spring",
+      "id": "https://openrig.eu/plugins/spring"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Swell",
+      "id": "https://openrig.eu/plugins/swell"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Tremolo",
+      "id": "https://openrig.eu/plugins/tremolo"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Tremolo Stereo",
+      "id": "https://openrig.eu/plugins/tremolo-stereo"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Vibe",
+      "id": "https://openrig.eu/plugins/vibe"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Vibe Stereo",
+      "id": "https://openrig.eu/plugins/vibe-stereo"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Wah",
+      "id": "https://openrig.eu/plugins/wah"
+    },
+    {
+      "format": "LV2",
+      "name": "OR Whammy",
+      "id": "https://openrig.eu/plugins/whammy"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.4.0",
+      "assets": {
+        "linux-arm64": {
+          "url": "https://github.com/Siryu6/openrig-fx/releases/download/v0.4.0/openrig-fx-0.4.0-aarch64.tar.gz",
+          "sha256": "fdc6a984db74da421f57f10094776af8322d7c62113f112d82a5d6b5776896bb",
+          "size": 4635035,
+          "bundles": [
+            "openrig-fx-0.4.0-aarch64/or-ambient.lv2",
+            "openrig-fx-0.4.0-aarch64/or-black-dist.lv2",
+            "openrig-fx-0.4.0-aarch64/or-chorus.lv2",
+            "openrig-fx-0.4.0-aarch64/or-comp.lv2",
+            "openrig-fx-0.4.0-aarch64/or-drive.lv2",
+            "openrig-fx-0.4.0-aarch64/or-drop.lv2",
+            "openrig-fx-0.4.0-aarch64/or-echo.lv2",
+            "openrig-fx-0.4.0-aarch64/or-envelope.lv2",
+            "openrig-fx-0.4.0-aarch64/or-eq.lv2",
+            "openrig-fx-0.4.0-aarch64/or-flanger.lv2",
+            "openrig-fx-0.4.0-aarch64/or-freeze.lv2",
+            "openrig-fx-0.4.0-aarch64/or-gate.lv2",
+            "openrig-fx-0.4.0-aarch64/or-green-drive.lv2",
+            "openrig-fx-0.4.0-aarch64/or-hall.lv2",
+            "openrig-fx-0.4.0-aarch64/or-harmonizer.lv2",
+            "openrig-fx-0.4.0-aarch64/or-octaver.lv2",
+            "openrig-fx-0.4.0-aarch64/or-phaser.lv2",
+            "openrig-fx-0.4.0-aarch64/or-plate.lv2",
+            "openrig-fx-0.4.0-aarch64/or-rotary.lv2",
+            "openrig-fx-0.4.0-aarch64/or-splinter.lv2",
+            "openrig-fx-0.4.0-aarch64/or-spring.lv2",
+            "openrig-fx-0.4.0-aarch64/or-tremolo.lv2",
+            "openrig-fx-0.4.0-aarch64/or-vibe.lv2",
+            "openrig-fx-0.4.0-aarch64/or-wah.lv2",
+            "openrig-fx-0.4.0-aarch64/or-whammy.lv2"
+          ]
+        },
+        "linux-x64": {
+          "url": "https://github.com/Siryu6/openrig-fx/releases/download/v0.4.0/openrig-fx-0.4.0-x86_64.tar.gz",
+          "sha256": "362e80e57164e4e09bc337d46cc6d65cc310dc9196c52ee6d480a300c32795df",
+          "size": 4941281,
+          "bundles": [
+            "openrig-fx-0.4.0-x86_64/or-ambient.lv2",
+            "openrig-fx-0.4.0-x86_64/or-black-dist.lv2",
+            "openrig-fx-0.4.0-x86_64/or-chorus.lv2",
+            "openrig-fx-0.4.0-x86_64/or-comp.lv2",
+            "openrig-fx-0.4.0-x86_64/or-drive.lv2",
+            "openrig-fx-0.4.0-x86_64/or-drop.lv2",
+            "openrig-fx-0.4.0-x86_64/or-echo.lv2",
+            "openrig-fx-0.4.0-x86_64/or-envelope.lv2",
+            "openrig-fx-0.4.0-x86_64/or-eq.lv2",
+            "openrig-fx-0.4.0-x86_64/or-flanger.lv2",
+            "openrig-fx-0.4.0-x86_64/or-freeze.lv2",
+            "openrig-fx-0.4.0-x86_64/or-gate.lv2",
+            "openrig-fx-0.4.0-x86_64/or-green-drive.lv2",
+            "openrig-fx-0.4.0-x86_64/or-hall.lv2",
+            "openrig-fx-0.4.0-x86_64/or-harmonizer.lv2",
+            "openrig-fx-0.4.0-x86_64/or-octaver.lv2",
+            "openrig-fx-0.4.0-x86_64/or-phaser.lv2",
+            "openrig-fx-0.4.0-x86_64/or-plate.lv2",
+            "openrig-fx-0.4.0-x86_64/or-rotary.lv2",
+            "openrig-fx-0.4.0-x86_64/or-splinter.lv2",
+            "openrig-fx-0.4.0-x86_64/or-spring.lv2",
+            "openrig-fx-0.4.0-x86_64/or-tremolo.lv2",
+            "openrig-fx-0.4.0-x86_64/or-vibe.lv2",
+            "openrig-fx-0.4.0-x86_64/or-wah.lv2",
+            "openrig-fx-0.4.0-x86_64/or-whammy.lv2"
+          ]
+        }
+      }
+    }
+  ]
+}

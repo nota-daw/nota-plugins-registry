@@ -1,0 +1,36 @@
+{
+  "id": "the-lost-hertz",
+  "name": "The Lost Hertz",
+  "developer": "Greasy",
+  "description": "Data-loss effect: spectral loss, dropped packets and low-bitrate codec artefacts.",
+  "homepage": "https://greasy.wtf/cratez",
+  "repo": "https://github.com/GreasyCratez/TheLostHertz",
+  "license": "MIT",
+  "kind": "effect",
+  "tags": [
+    "lo-fi",
+    "glitch",
+    "codec"
+  ],
+  "provides": [
+    {
+      "format": "VST2",
+      "name": "The Lost Hertz"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.1.3",
+      "assets": {
+        "windows-x64": {
+          "url": "https://github.com/GreasyCratez/TheLostHertz/releases/download/v1.1.3/The-Lost-Hertz-1.1.3-Windows-VST2.zip",
+          "sha256": "bdb00a41234d590fd70ca27ad7208b638b81b39b978ff7a9cc3c3956a265df7f",
+          "size": 5162939,
+          "bundles": [
+            "The Lost Hertz/the-lost-hertz.dll"
+          ]
+        }
+      }
+    }
+  ]
+}
