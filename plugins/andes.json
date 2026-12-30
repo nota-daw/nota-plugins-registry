@@ -1,0 +1,51 @@
+{
+  "id": "andes",
+  "name": "Andes-1",
+  "developer": "Artem Popov",
+  "description": "Experimental synthesizer that builds its waveforms from Perlin noise.",
+  "homepage": "https://artfwo.github.io/andes/",
+  "repo": "https://github.com/artfwo/andes",
+  "license": "GPL-3.0",
+  "kind": "instrument",
+  "tags": [
+    "synth",
+    "noise"
+  ],
+  "provides": [
+    {
+      "format": "VST2",
+      "name": "Andes-1"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.2",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/artfwo/andes/releases/download/v0.2/Andes1-v0.2-linux64.tar.gz",
+          "sha256": "227cc22ef7b7cbf0945a6c428b6134911c7b09400908908132024ecd6563e3cc",
+          "size": 6073667,
+          "bundles": [
+            "Andes1-v0.2-linux64/Andes-1.so"
+          ]
+        },
+        "macos-x64": {
+          "url": "https://github.com/artfwo/andes/releases/download/v0.2/Andes1-v0.2-mac.zip",
+          "sha256": "42165bcf77b99e1dbecf31528402c2d0bbb80c1c1153f64a686a5f0645d85a1f",
+          "size": 5229715,
+          "bundles": [
+            "Andes1-v0.2-mac/Andes-1.vst"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/artfwo/andes/releases/download/v0.2/Andes1-v0.2-win64.zip",
+          "sha256": "878781faf4acd931b6f30ce55f3bada63f83825a1436e19f116bf9680302cb9a",
+          "size": 3463564,
+          "bundles": [
+            "Andes1-v0.2-win64/Andes-1.dll"
+          ]
+        }
+      }
+    }
+  ]
+}

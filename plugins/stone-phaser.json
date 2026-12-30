@@ -1,0 +1,57 @@
+{
+  "id": "stone-phaser",
+  "name": "Stone Phaser",
+  "developer": "JP Cimalando",
+  "description": "Classic analog phaser, in mono and stereo versions.",
+  "repo": "https://github.com/jpcima/stone-phaser",
+  "license": "BSL-1.0",
+  "kind": "effect",
+  "tags": [
+    "phaser",
+    "modulation"
+  ],
+  "provides": [
+    {
+      "format": "VST2",
+      "name": "Stone phaser"
+    },
+    {
+      "format": "VST2",
+      "name": "Stone phaser stereo"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.1.2",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/jpcima/stone-phaser/releases/download/v0.1.2/stone-phaser-0.1.2-linux64.zip",
+          "sha256": "4ba5ba79e0320c324e5e8cd46344fd6c0f88bdaff60592676f39cc02d84ff28c",
+          "size": 2972870,
+          "bundles": [
+            "stone-phaser-0.1.2-linux64/stone-phaser-stereo-vst.so",
+            "stone-phaser-0.1.2-linux64/stone-phaser-vst.so"
+          ]
+        },
+        "macos-x64": {
+          "url": "https://github.com/jpcima/stone-phaser/releases/download/v0.1.2/stone-phaser-0.1.2-macos.zip",
+          "sha256": "91ddf24e935793c9f9bd295b466f76a87e318e62cf5cc39f0273c0e6a9c0bda0",
+          "size": 1123303,
+          "bundles": [
+            "stone-phaser-0.1.2-macos/stone-phaser-stereo.vst",
+            "stone-phaser-0.1.2-macos/stone-phaser.vst"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/jpcima/stone-phaser/releases/download/v0.1.2/stone-phaser-0.1.2-win64.zip",
+          "sha256": "34687223fee68b71a864beb8729aa2796c207f049590dc3131c97c8800a25e59",
+          "size": 1742575,
+          "bundles": [
+            "stone-phaser-0.1.2-win64/stone-phaser-stereo-vst.dll",
+            "stone-phaser-0.1.2-win64/stone-phaser-vst.dll"
+          ]
+        }
+      }
+    }
+  ]
+}

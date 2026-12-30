@@ -2,9 +2,10 @@
 """Nota plugin registry tool (stdlib only).
 
   validate            static checks on every manifest in plugins/
-  build [--out DIR]   write DIR/index.json (what Nota downloads)
+  build [--out DIR]   write DIR/index.json (VST3 only, schema 1: every released Nota) and
+                      DIR/index-2.json (all formats, schema 2)
   verify [ID ...]     download assets, check size + sha256, unpack, check bundles exist
-  inspect URL|FILE    download + hash + unpack one release asset and list its .vst3 bundles
+  inspect URL|FILE    download + hash + unpack one release asset and list its plugin bundles
                       (the quickest way to fill in a new manifest version)
   outdated            compare each plugin's newest version with its latest GitHub release
 
@@ -35,6 +36,12 @@ PLUGINS = ROOT / "plugins"
 CACHE = Path(os.environ.get("NOTA_REGISTRY_CACHE", ROOT / ".cache"))
 
 SCHEMA_VERSION = 1
+ALL_FORMATS_SCHEMA_VERSION = 2
+# Bundle suffixes per plugin format. VST2 differs by OS: .vst (macOS), .dll (Windows), .so (Linux).
+FORMATS = {"VST3": (".vst3",), "CLAP": (".clap",), "LV2": (".lv2",), "VST2": (".vst", ".dll", ".so")}
+VST2_SUFFIX = {"macos": ".vst", "windows": ".dll", "linux": ".so"}
+# Nota identifies these by a stable id (the CLAP id, the LV2 URI) and not by the display name.
+FORMATS_WITH_ID = {"CLAP", "LV2"}
 PLATFORMS = {
     "macos-universal", "macos-arm64", "macos-x64",
     "windows-x64", "windows-arm64",
@@ -94,6 +101,16 @@ def owners() -> tuple[dict[str, str], dict[tuple[str, str], str]]:
         for n in names:
             by_name.setdefault(n, m["id"])
     return by_repo, by_name
+
+
+def manifest_format(m: dict) -> str:
+    """The one plugin format a manifest installs."""
+    provides = m.get("provides") or [{}]
+    return provides[0].get("format", "VST3")
+
+
+def bundle_suffixes(fmt: str, platform: str) -> tuple[str, ...]:
+    return (VST2_SUFFIX.get(platform.split("-")[0], ""),) if fmt == "VST2" else FORMATS.get(fmt, ())
 
 
 def archive_kind(asset: dict) -> str | None:
@@ -160,8 +177,13 @@ def validate_manifest(path: Path, m: dict) -> list[str]:
         err("provides must be a non-empty list")
     else:
         for i, pr in enumerate(provides):
-            if pr.get("format") != "VST3" or not pr.get("name"):
-                err(f"provides[{i}] needs format 'VST3' and the plugin's display name")
+            if pr.get("format") not in FORMATS or not pr.get("name"):
+                err(f"provides[{i}] needs a format ({', '.join(FORMATS)}) and the plugin's display name")
+            elif pr["format"] in FORMATS_WITH_ID and not pr.get("id"):
+                err(f"provides[{i}] needs the plugin's {'URI' if pr['format'] == 'LV2' else 'CLAP id'} as 'id'")
+        if len({pr.get("format") for pr in provides}) > 1:
+            err("provides must use one format: a manifest installs one format")
+    fmt = manifest_format(m)
 
     versions = m["versions"]
     if not isinstance(versions, list) or not versions:
@@ -200,11 +222,12 @@ def validate_manifest(path: Path, m: dict) -> list[str]:
                 err(f"{where}: inner must be a relative path to a nested archive")
             bundles = a.get("bundles")
             if not isinstance(bundles, list) or not bundles:
-                err(f"{where}: bundles must list the .vst3 paths inside the archive")
+                err(f"{where}: bundles must list the {fmt} paths inside the archive")
             else:
+                suffixes = bundle_suffixes(fmt, plat)
                 for b in bundles:
-                    if not b.endswith(".vst3") or _unsafe(b):
-                        err(f"{where}: bundle '{b}' must be a relative path ending in .vst3")
+                    if not b.endswith(suffixes) or _unsafe(b):
+                        err(f"{where}: bundle '{b}' must be a relative path ending in {' or '.join(suffixes)}")
     return errs
 
 
@@ -266,16 +289,18 @@ def cmd_build(args) -> int:
     for plugin in plugins:
         plugin.pop("assetPattern", None)  # Only the registry tooling needs the selector.
     plugins.sort(key=lambda m: m["name"].lower())
-    index = {
-        "schema": SCHEMA_VERSION,
-        "generated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "plugins": plugins,
-    }
+    # Nota up to 0.64 installs whatever index.json lists into its VST3 folder, where a plugin
+    # of another format is never found. Those stay out of index.json and go to index-2.json.
+    vst3 = [m for m in plugins if manifest_format(m) == "VST3"]
+    generated = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
-    (out / "index.json").write_text(json.dumps(index, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    for name, schema, listed in (("index.json", SCHEMA_VERSION, vst3),
+                                 ("index-2.json", ALL_FORMATS_SCHEMA_VERSION, plugins)):
+        index = {"schema": schema, "generated": generated, "plugins": listed}
+        (out / name).write_text(json.dumps(index, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+        print(f"wrote {out / name} ({len(listed)} plugins)")
     (out / "index.html").write_text(_html(plugins), encoding="utf-8")
-    print(f"wrote {out / 'index.json'} ({len(plugins)} plugins)")
     return 0
 
 
@@ -283,14 +308,15 @@ def _html(plugins: list[dict]) -> str:
     from html import escape
     rows = "\n".join(
         f"<tr><td><a href='{escape(m['repo'])}'>{escape(m['name'])}</a></td><td>{escape(m['developer'])}</td>"
-        f"<td>{escape(m['kind'])}</td><td>{escape(m['versions'][0]['version'])}</td><td>{escape(m['license'])}</td>"
+        f"<td>{escape(m['kind'])}</td><td>{escape(manifest_format(m))}</td><td>{escape(m['versions'][0]['version'])}</td><td>{escape(m['license'])}</td>"
         f"<td>{escape(', '.join(sorted(m['versions'][0]['assets'])))}</td></tr>"
         for m in plugins)
     return ("<!doctype html><meta charset=utf-8><title>Nota plugin registry</title>"
             "<style>body{font:14px system-ui;margin:2em}td,th{padding:4px 10px;text-align:left}</style>"
             "<h1>Nota plugin registry</h1><p>Open-source plugins installable from Nota. "
-            "Machine-readable: <a href='index.json'>index.json</a>.</p>"
-            f"<table><tr><th>Plugin</th><th>Developer</th><th>Kind</th><th>Version</th><th>License</th><th>Platforms</th></tr>{rows}</table>\n")
+            "Machine-readable: <a href='index-2.json'>index-2.json</a> (all formats), "
+            "<a href='index.json'>index.json</a> (VST3 only).</p>"
+            f"<table><tr><th>Plugin</th><th>Developer</th><th>Kind</th><th>Format</th><th>Version</th><th>License</th><th>Platforms</th></tr>{rows}</table>\n")
 
 
 # --- download + unpack ----------------------------------------------------------
@@ -429,16 +455,21 @@ def expand_asset(asset: dict, work: Path) -> Path:
     return root
 
 
-def find_bundles(root: Path) -> list[str]:
-    """Outermost *.vst3 entries under root, as sorted relative paths."""
+def find_bundles(root: Path, fmt: str = "VST3") -> list[str]:
+    """Outermost bundles of one format under root, as sorted relative paths."""
+    wanted = FORMATS[fmt]
+    # A .dll or .so inside another plugin's bundle is that bundle's binary, not a VST2 plugin.
+    closed = (".vst3", ".clap", ".lv2", ".vst", ".component", ".app")
     found = []
     for dirpath, dirnames, filenames in os.walk(root):
         for name in list(dirnames):
-            if name.lower().endswith(".vst3"):
+            is_bundle = name.lower().endswith(wanted)
+            if is_bundle:
                 found.append(os.path.relpath(os.path.join(dirpath, name), root))
+            if is_bundle or fmt == "VST2" and name.lower().endswith(closed):
                 dirnames.remove(name)  # don't descend into a bundle
         for name in filenames:
-            if name.lower().endswith(".vst3"):
+            if name.lower().endswith(wanted) and not name.startswith("._"):
                 found.append(os.path.relpath(os.path.join(dirpath, name), root))
     return sorted(p.replace(os.sep, "/") for p in found)
 
@@ -476,7 +507,7 @@ def cmd_verify(args) -> int:
                     root = expand_asset(asset, Path(tmp))
                     missing = [b for b in asset["bundles"] if not (root / b).exists()]
                     if missing:
-                        raise ValueError(f"bundles not found: {missing}; archive has {find_bundles(root)}")
+                        raise ValueError(f"bundles not found: {missing}; archive has {find_bundles(root, manifest_format(m))}")
                     print(f"ok    {label}")
                 except Exception as e:  # noqa: BLE001 — report and carry on
                     print(f"FAIL  {label}: {e}")
@@ -504,7 +535,7 @@ def cmd_inspect(args) -> int:
             nested = root / args.inner
             root = Path(tmp) / "inner"
             unpack(nested, archive_kind_of(args.inner), root)
-        bundles = find_bundles(root)
+        bundles = find_bundles(root, args.format)
         print("bundles", json.dumps(bundles, indent=2) if bundles else "(none)")
         if not bundles and not args.inner:
             print("nested archives (retry with --inner PATH):")
@@ -545,6 +576,7 @@ def main() -> int:
     i = sub.add_parser("inspect")
     i.add_argument("source", help="release asset URL or local file")
     i.add_argument("--archive", choices=sorted(ARCHIVES))
+    i.add_argument("--format", choices=list(FORMATS), default="VST3")
     i.add_argument("--inner", help="nested archive path to expand as well")
     i.set_defaults(fn=cmd_inspect)
     sub.add_parser("outdated").set_defaults(fn=cmd_outdated)

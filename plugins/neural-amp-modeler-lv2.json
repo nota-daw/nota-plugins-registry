@@ -1,0 +1,45 @@
+{
+  "id": "neural-amp-modeler-lv2",
+  "name": "Neural Amp Modeler",
+  "developer": "Mike Oliphant",
+  "description": "Plays Neural Amp Modeler captures of guitar amps and pedals.",
+  "repo": "https://github.com/mikeoliphant/neural-amp-modeler-lv2",
+  "license": "GPL-3.0",
+  "kind": "effect",
+  "tags": [
+    "guitar",
+    "amp",
+    "neural"
+  ],
+  "notes": "Needs neural model files (.nam or similar), which are a separate download.",
+  "provides": [
+    {
+      "format": "LV2",
+      "name": "Neural Amp Modeler",
+      "id": "http://github.com/mikeoliphant/neural-amp-modeler-lv2"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.2.5",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/mikeoliphant/neural-amp-modeler-lv2/releases/download/v0.2.5/neural_amp_modeler_lv2_linux_x64.tgz",
+          "sha256": "942f1f0738193698a2e85c2242bf567726830bcf7834ed5513789c941a89ee0e",
+          "size": 2336246,
+          "bundles": [
+            "neural_amp_modeler.lv2"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/mikeoliphant/neural-amp-modeler-lv2/releases/download/v0.2.5/neural_amp_modeler_lv2_win_x64.zip",
+          "sha256": "8bfa519063dc574aad82aa1367769413056397f5bf0188e4f3caaadd88869e85",
+          "size": 1417935,
+          "bundles": [
+            "neural_amp_modeler.lv2"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "ninjas2",
+  "name": "Ninjas 2",
+  "developer": "Clearly Broken Software",
+  "description": "Sample slicer that spreads the slices of a loop across the keyboard.",
+  "repo": "https://github.com/clearly-broken-software/ninjas2",
+  "license": "GPL-3.0",
+  "kind": "instrument",
+  "tags": [
+    "sampler",
+    "slicer"
+  ],
+  "notes": "On Linux it needs the libsndfile and libsamplerate system libraries.",
+  "provides": [
+    {
+      "format": "LV2",
+      "name": "Ninjas 2",
+      "id": "https://github.com/rghvdberg/ninjas2"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.2.0",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/clearly-broken-software/ninjas2/releases/download/v0.2.0/ninjas2-linux64.zip",
+          "sha256": "714c10fa2f6c0163b98c3186361f6ed673eb67b566d8e81284da3babff67f581",
+          "size": 1437316,
+          "bundles": [
+            "ninjas2-linux64/ninjas2.lv2"
+          ]
+        },
+        "macos-x64": {
+          "url": "https://github.com/clearly-broken-software/ninjas2/releases/download/v0.2.0/ninjas2-macos.zip",
+          "sha256": "d0068e3eefb24265880702f2e11d8129f8b5acfd3a3a5d0faa9a6ecb136ac02c",
+          "size": 5123506,
+          "bundles": [
+            "ninjas2-macos/ninjas2.lv2"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/clearly-broken-software/ninjas2/releases/download/v0.2.0/ninjas2-win64.zip",
+          "sha256": "238725071586c29746f77ff205afcc407809f454ee9e6c5d9bde0362dc2e91a5",
+          "size": 5988233,
+          "bundles": [
+            "ninjas2-win64/ninjas2.lv2"
+          ]
+        }
+      }
+    }
+  ]
+}

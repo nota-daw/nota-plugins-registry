@@ -1,0 +1,43 @@
+{
+  "id": "loopino",
+  "name": "Loopino",
+  "developer": "Hermann",
+  "description": "Sampler that turns a loaded or recorded sound into a playable loop.",
+  "repo": "https://github.com/brummer10/Loopino",
+  "license": "BSD-3-Clause",
+  "kind": "instrument",
+  "tags": [
+    "sampler",
+    "loop"
+  ],
+  "provides": [
+    {
+      "format": "CLAP",
+      "name": "Loopino",
+      "id": "com.brummer10.Loopino"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.9.6",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/brummer10/Loopino/releases/download/v0.9.6/Loopino-clap-v0.9.6-linux-x86_64.tar.xz",
+          "sha256": "bec4a2f1e61ba4c713ae260cb8aee8bd9ab9ba3d20f2ff00edaf487a2ecf5ee8",
+          "size": 2366116,
+          "bundles": [
+            "Loopino-clap-v0.9.6/loopino.clap"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/brummer10/Loopino/releases/download/v0.9.6/Loopino-clap-v0.9.6-win64.zip",
+          "sha256": "ea109caf07b61702e8b73923769d4985d4499a2d5ef63c92eaf6ff147fe245d0",
+          "size": 3133739,
+          "bundles": [
+            "Loopino-clap-v0.9.6/loopino.clap"
+          ]
+        }
+      }
+    }
+  ]
+}

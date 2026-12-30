@@ -1,0 +1,117 @@
+{
+  "id": "eq10q",
+  "name": "EQ10Q",
+  "developer": "sapista",
+  "description": "Parametric equalizers, compressors, gates and a bass enhancer.",
+  "repo": "https://github.com/sapista/eq10q",
+  "license": "GPL-3.0",
+  "kind": "bundle",
+  "tags": [
+    "eq",
+    "compressor",
+    "gate"
+  ],
+  "notes": "On Linux it needs the gtkmm 2.4 and FFTW 3 system libraries.",
+  "provides": [
+    {
+      "format": "LV2",
+      "name": "BassUp",
+      "id": "http://eq10q.sourceforge.net/bassup"
+    },
+    {
+      "format": "LV2",
+      "name": "CS10QM",
+      "id": "http://eq10q.sourceforge.net/compressor"
+    },
+    {
+      "format": "LV2",
+      "name": "CS10QM-SC",
+      "id": "http://eq10q.sourceforge.net/compressor_sc"
+    },
+    {
+      "format": "LV2",
+      "name": "CS10QS",
+      "id": "http://eq10q.sourceforge.net/compressor_stereo"
+    },
+    {
+      "format": "LV2",
+      "name": "CS10QS-SC",
+      "id": "http://eq10q.sourceforge.net/compressor_stereo_sc"
+    },
+    {
+      "format": "LV2",
+      "name": "EQ10Q Mono",
+      "id": "http://eq10q.sourceforge.net/eq/eq10qm"
+    },
+    {
+      "format": "LV2",
+      "name": "EQ10Q Stereo",
+      "id": "http://eq10q.sourceforge.net/eq/eq10qs"
+    },
+    {
+      "format": "LV2",
+      "name": "EQ1Q Mono",
+      "id": "http://eq10q.sourceforge.net/eq/eq1qm"
+    },
+    {
+      "format": "LV2",
+      "name": "EQ1Q Stereo",
+      "id": "http://eq10q.sourceforge.net/eq/eq1qs"
+    },
+    {
+      "format": "LV2",
+      "name": "EQ4Q Mono",
+      "id": "http://eq10q.sourceforge.net/eq/eq4qm"
+    },
+    {
+      "format": "LV2",
+      "name": "EQ4Q Stereo",
+      "id": "http://eq10q.sourceforge.net/eq/eq4qs"
+    },
+    {
+      "format": "LV2",
+      "name": "EQ6Q Mono",
+      "id": "http://eq10q.sourceforge.net/eq/eq6qm"
+    },
+    {
+      "format": "LV2",
+      "name": "EQ6Q Stereo",
+      "id": "http://eq10q.sourceforge.net/eq/eq6qs"
+    },
+    {
+      "format": "LV2",
+      "name": "GT10QM",
+      "id": "http://eq10q.sourceforge.net/gate"
+    },
+    {
+      "format": "LV2",
+      "name": "GT10QS",
+      "id": "http://eq10q.sourceforge.net/gate_stereo"
+    },
+    {
+      "format": "LV2",
+      "name": "LR2MS",
+      "id": "http://eq10q.sourceforge.net/matrix_lr2ms"
+    },
+    {
+      "format": "LV2",
+      "name": "MS2LR",
+      "id": "http://eq10q.sourceforge.net/matrix_ms2lr"
+    }
+  ],
+  "versions": [
+    {
+      "version": "2.3",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/sapista/eq10q/releases/download/eq10q/EQ10QPlugins.zip",
+          "sha256": "e4114860c2bf8c9bcbd1fb77b1a298dba39ae6640b6030f32bc24d824b3383fd",
+          "size": 1132789,
+          "bundles": [
+            "EQ10QPlugins.lv2"
+          ]
+        }
+      }
+    }
+  ]
+}

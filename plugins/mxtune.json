@@ -1,0 +1,43 @@
+{
+  "id": "mxtune",
+  "name": "MXTune",
+  "developer": "liuanlin-mx",
+  "description": "Pitch correction with automatic and manual tuning.",
+  "repo": "https://github.com/liuanlin-mx/MXTune",
+  "license": "GPL-3.0",
+  "kind": "effect",
+  "tags": [
+    "pitch",
+    "vocal",
+    "tuning"
+  ],
+  "provides": [
+    {
+      "format": "VST2",
+      "name": "MXTune"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.2.0",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/liuanlin-mx/MXTune/releases/download/v1.2.0/ubuntu1804_x86_64_vst_v1.2.0.zip",
+          "sha256": "50493cad15b858ab0376f6253cf27232c36a8aa41a61991ea9c6a92e6a401fe7",
+          "size": 4080741,
+          "bundles": [
+            "ubuntu1804_x86_64_vst_v1.2.0/mx_tune.so"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/liuanlin-mx/MXTune/releases/download/v1.2.0/windows_x86_64_vst_v1.2.0.zip",
+          "sha256": "861ad556d4767108844ff44ee84656fc2fb71c89af72a385f590ffd9996799a6",
+          "size": 6658226,
+          "bundles": [
+            "windows_x86_64_vst_v1.2.0/mx_tune.dll"
+          ]
+        }
+      }
+    }
+  ]
+}

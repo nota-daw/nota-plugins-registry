@@ -1,0 +1,34 @@
+{
+  "id": "dattorro-reverb",
+  "name": "Dattorro Reverb",
+  "developer": "Kai Q Lan",
+  "description": "Plate-style reverb based on the Dattorro design.",
+  "repo": "https://github.com/chaosprint/dattorro-vst-rs",
+  "license": "MIT",
+  "kind": "effect",
+  "tags": [
+    "reverb",
+    "plate"
+  ],
+  "provides": [
+    {
+      "format": "VST2",
+      "name": "Dattorro Reverb"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "assets": {
+        "macos-x64": {
+          "url": "https://github.com/chaosprint/dattorro-vst-rs/releases/download/v0.1.0/DattorroReverb-mac.zip",
+          "sha256": "a60024477ef2c5c518989f5dc45c69309300615275cb94fc104ed229af640fe1",
+          "size": 1343263,
+          "bundles": [
+            "DattorroReverb.vst"
+          ]
+        }
+      }
+    }
+  ]
+}

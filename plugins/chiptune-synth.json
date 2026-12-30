@@ -1,0 +1,35 @@
+{
+  "id": "chiptune-synth",
+  "name": "Chiptune Synth",
+  "developer": "Agustín Moyano",
+  "description": "8-bit style chiptune synthesizer.",
+  "repo": "https://github.com/AgustinMoyanoD/chiptune_synth",
+  "license": "MIT",
+  "kind": "instrument",
+  "tags": [
+    "synth",
+    "chiptune"
+  ],
+  "provides": [
+    {
+      "format": "CLAP",
+      "name": "Chiptune Synth",
+      "id": "com.chiptunesynth.osc"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.3.0",
+      "assets": {
+        "windows-x64": {
+          "url": "https://github.com/AgustinMoyanoD/chiptune_synth/releases/download/v0.3.0/ChiptuneSynth-Win64-Portable.zip",
+          "sha256": "41d61bcc3231a7d05b4fd33b27031d9c7bfc6b245034ee091be9d50f01df8c36",
+          "size": 57520,
+          "bundles": [
+            "chiptune_synth.clap"
+          ]
+        }
+      }
+    }
+  ]
+}

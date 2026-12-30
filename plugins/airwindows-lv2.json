@@ -1,0 +1,523 @@
+{
+  "id": "airwindows-lv2",
+  "name": "Airwindows LV2",
+  "developer": "Hannes Braun",
+  "description": "A selection of Airwindows effects ported to LV2.",
+  "repo": "https://github.com/hannesbraun/airwindows-lv2",
+  "license": "MIT",
+  "kind": "bundle",
+  "tags": [
+    "eq",
+    "dynamics",
+    "utility"
+  ],
+  "notes": "Development has moved to SourceHut; this is the last release on GitHub.",
+  "provides": [
+    {
+      "format": "LV2",
+      "name": "Acceleration",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/acceleration"
+    },
+    {
+      "format": "LV2",
+      "name": "Acceleration2",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/acceleration2"
+    },
+    {
+      "format": "LV2",
+      "name": "ADClip7",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/adclip7"
+    },
+    {
+      "format": "LV2",
+      "name": "Baxandall",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/baxandall"
+    },
+    {
+      "format": "LV2",
+      "name": "BitShiftGain",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/bitshiftgain"
+    },
+    {
+      "format": "LV2",
+      "name": "BitShiftPan",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/bitshiftpan"
+    },
+    {
+      "format": "LV2",
+      "name": "BrightAmbience",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/brightambience"
+    },
+    {
+      "format": "LV2",
+      "name": "BrightAmbience2",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/brightambience2"
+    },
+    {
+      "format": "LV2",
+      "name": "BrightAmbience3",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/brightambience3"
+    },
+    {
+      "format": "LV2",
+      "name": "BussColors4",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/busscolors4"
+    },
+    {
+      "format": "LV2",
+      "name": "Capacitor",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/capacitor"
+    },
+    {
+      "format": "LV2",
+      "name": "Capacitor2",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/capacitor2"
+    },
+    {
+      "format": "LV2",
+      "name": "Channel8",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/channel8"
+    },
+    {
+      "format": "LV2",
+      "name": "Channel9",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/channel9"
+    },
+    {
+      "format": "LV2",
+      "name": "ClipOnly",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/cliponly"
+    },
+    {
+      "format": "LV2",
+      "name": "ClipOnly2",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/cliponly2"
+    },
+    {
+      "format": "LV2",
+      "name": "ClipSoftly",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/clipsoftly"
+    },
+    {
+      "format": "LV2",
+      "name": "Compresaturator",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/compresaturator"
+    },
+    {
+      "format": "LV2",
+      "name": "Console0Buss",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/console0buss"
+    },
+    {
+      "format": "LV2",
+      "name": "Console0Channel",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/console0channel"
+    },
+    {
+      "format": "LV2",
+      "name": "Console6Buss",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/console6buss"
+    },
+    {
+      "format": "LV2",
+      "name": "Console6Channel",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/console6channel"
+    },
+    {
+      "format": "LV2",
+      "name": "Console7Buss",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/console7buss"
+    },
+    {
+      "format": "LV2",
+      "name": "Console7Cascade",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/console7cascade"
+    },
+    {
+      "format": "LV2",
+      "name": "Console7Channel",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/console7channel"
+    },
+    {
+      "format": "LV2",
+      "name": "Console7Crunch",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/console7crunch"
+    },
+    {
+      "format": "LV2",
+      "name": "curve",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/curve"
+    },
+    {
+      "format": "LV2",
+      "name": "DCVoltage",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/dcvoltage"
+    },
+    {
+      "format": "LV2",
+      "name": "DeBess",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/debess"
+    },
+    {
+      "format": "LV2",
+      "name": "Desk",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/desk"
+    },
+    {
+      "format": "LV2",
+      "name": "Distance2",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/distance2"
+    },
+    {
+      "format": "LV2",
+      "name": "DrumSlam",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/drumslam"
+    },
+    {
+      "format": "LV2",
+      "name": "Dyno",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/dyno"
+    },
+    {
+      "format": "LV2",
+      "name": "EdIsDim",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/edisdim"
+    },
+    {
+      "format": "LV2",
+      "name": "EQ",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/eq"
+    },
+    {
+      "format": "LV2",
+      "name": "EveryTrim",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/everytrim"
+    },
+    {
+      "format": "LV2",
+      "name": "Facet",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/facet"
+    },
+    {
+      "format": "LV2",
+      "name": "Focus",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/focus"
+    },
+    {
+      "format": "LV2",
+      "name": "Fracture",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/fracture"
+    },
+    {
+      "format": "LV2",
+      "name": "Galactic",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/galactic"
+    },
+    {
+      "format": "LV2",
+      "name": "Golem",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/golem"
+    },
+    {
+      "format": "LV2",
+      "name": "HermeTrim",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/hermetrim"
+    },
+    {
+      "format": "LV2",
+      "name": "HighGlossDither",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/highglossdither"
+    },
+    {
+      "format": "LV2",
+      "name": "Hypersonic",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/hypersonic"
+    },
+    {
+      "format": "LV2",
+      "name": "Infinity",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/infinity"
+    },
+    {
+      "format": "LV2",
+      "name": "Infinity2",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/infinity2"
+    },
+    {
+      "format": "LV2",
+      "name": "Infrasonic",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/infrasonic"
+    },
+    {
+      "format": "LV2",
+      "name": "Interstage",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/interstage"
+    },
+    {
+      "format": "LV2",
+      "name": "IronOxideClassic2",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/ironoxideclassic2"
+    },
+    {
+      "format": "LV2",
+      "name": "LeftoMono",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/leftomono"
+    },
+    {
+      "format": "LV2",
+      "name": "Mackity",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/mackity"
+    },
+    {
+      "format": "LV2",
+      "name": "MatrixVerb",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/matrixverb"
+    },
+    {
+      "format": "LV2",
+      "name": "MidSide",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/midside"
+    },
+    {
+      "format": "LV2",
+      "name": "Mojo",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/mojo"
+    },
+    {
+      "format": "LV2",
+      "name": "Monitoring",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/monitoring"
+    },
+    {
+      "format": "LV2",
+      "name": "MoNoam",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/monoam"
+    },
+    {
+      "format": "LV2",
+      "name": "MV",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/mv"
+    },
+    {
+      "format": "LV2",
+      "name": "Nikola",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/nikola"
+    },
+    {
+      "format": "LV2",
+      "name": "PhaseNudge",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/phasenudge"
+    },
+    {
+      "format": "LV2",
+      "name": "PitchNasty",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/pitchnasty"
+    },
+    {
+      "format": "LV2",
+      "name": "PocketVerbs",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/pocketverbs"
+    },
+    {
+      "format": "LV2",
+      "name": "PowerSag",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/powersag"
+    },
+    {
+      "format": "LV2",
+      "name": "PowerSag2",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/powersag2"
+    },
+    {
+      "format": "LV2",
+      "name": "Pressure5",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/pressure5"
+    },
+    {
+      "format": "LV2",
+      "name": "PurestConsole2Buss",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/purestconsole2buss"
+    },
+    {
+      "format": "LV2",
+      "name": "PurestConsole2Channel",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/purestconsole2channel"
+    },
+    {
+      "format": "LV2",
+      "name": "PurestConsoleBuss",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/purestconsolebuss"
+    },
+    {
+      "format": "LV2",
+      "name": "PurestConsoleChannel",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/purestconsolechannel"
+    },
+    {
+      "format": "LV2",
+      "name": "PurestDrive",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/purestdrive"
+    },
+    {
+      "format": "LV2",
+      "name": "PurestGain",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/purestgain"
+    },
+    {
+      "format": "LV2",
+      "name": "Recurve",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/recurve"
+    },
+    {
+      "format": "LV2",
+      "name": "RightoMono",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/rightomono"
+    },
+    {
+      "format": "LV2",
+      "name": "SampleDelay",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/sampledelay"
+    },
+    {
+      "format": "LV2",
+      "name": "SideDull",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/sidedull"
+    },
+    {
+      "format": "LV2",
+      "name": "Sidepass",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/sidepass"
+    },
+    {
+      "format": "LV2",
+      "name": "Slew",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/slew"
+    },
+    {
+      "format": "LV2",
+      "name": "SlewOnly",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/slewonly"
+    },
+    {
+      "format": "LV2",
+      "name": "Spiral",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/spiral"
+    },
+    {
+      "format": "LV2",
+      "name": "Spiral2",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/spiral2"
+    },
+    {
+      "format": "LV2",
+      "name": "Srsly2",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/srsly2"
+    },
+    {
+      "format": "LV2",
+      "name": "StarChild",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/starchild"
+    },
+    {
+      "format": "LV2",
+      "name": "SubsOnly",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/subsonly"
+    },
+    {
+      "format": "LV2",
+      "name": "ToTape6",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/totape6"
+    },
+    {
+      "format": "LV2",
+      "name": "TransDesk",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/transdesk"
+    },
+    {
+      "format": "LV2",
+      "name": "Tube",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/tube"
+    },
+    {
+      "format": "LV2",
+      "name": "Tube2",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/tube2"
+    },
+    {
+      "format": "LV2",
+      "name": "TubeDesk",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/tubedesk"
+    },
+    {
+      "format": "LV2",
+      "name": "Ultrasonic",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/ultrasonic"
+    },
+    {
+      "format": "LV2",
+      "name": "UltrasonicLite",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/ultrasoniclite"
+    },
+    {
+      "format": "LV2",
+      "name": "UltrasonicMed",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/ultrasonicmed"
+    },
+    {
+      "format": "LV2",
+      "name": "Verbity",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/verbity"
+    },
+    {
+      "format": "LV2",
+      "name": "Vibrato",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/vibrato"
+    },
+    {
+      "format": "LV2",
+      "name": "XBandpass",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/xbandpass"
+    },
+    {
+      "format": "LV2",
+      "name": "XNotch",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/xnotch"
+    },
+    {
+      "format": "LV2",
+      "name": "XRegion",
+      "id": "https://hannesbraun.net/ns/lv2/airwindows/xregion"
+    }
+  ],
+  "versions": [
+    {
+      "version": "20.0",
+      "assets": {
+        "macos-arm64": {
+          "url": "https://github.com/hannesbraun/airwindows-lv2/releases/download/v20.0/airwindows-lv2-aarch64-macos-20.0.tar.gz",
+          "sha256": "e38114a5a9b821d94561d56716cf5b2970684aca760757dd3087c1dda3d12d56",
+          "size": 355736,
+          "bundles": [
+            "airwindows-lv2-aarch64-macos/Airwindows.lv2"
+          ]
+        },
+        "macos-x64": {
+          "url": "https://github.com/hannesbraun/airwindows-lv2/releases/download/v20.0/airwindows-lv2-amd64-macos-20.0.tar.gz",
+          "sha256": "046bb7b815f86235e8599704fd69a23b2e1ad4575b06295b84cbbcd1305e243a",
+          "size": 330379,
+          "bundles": [
+            "airwindows-lv2-amd64-macos/Airwindows.lv2"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/hannesbraun/airwindows-lv2/releases/download/v20.0/airwindows-lv2-amd64-windows-20.0.zip",
+          "sha256": "6a1fe87889a84ea641234efdb440da74361922c5f804d69dd4ab6e580d9171f8",
+          "size": 4391717,
+          "bundles": [
+            "airwindows-lv2-amd64-windows/Airwindows.lv2"
+          ]
+        }
+      }
+    }
+  ]
+}

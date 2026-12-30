@@ -1,0 +1,36 @@
+{
+  "id": "blow",
+  "name": "B.Low",
+  "developer": "sjaehn",
+  "description": "Playful instrument that blows low sounds from below.",
+  "repo": "https://github.com/sjaehn/BLow",
+  "license": "GPL-3.0",
+  "kind": "instrument",
+  "tags": [
+    "synth",
+    "bass"
+  ],
+  "notes": "On Linux it needs the libsndfile system library.",
+  "provides": [
+    {
+      "format": "LV2",
+      "name": "B.Low",
+      "id": "https://www.jahnichen.de/plugins/lv2/BLow"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.2.0",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/sjaehn/BLow/releases/download/1.2.0/BLow.lv2.tar.xz",
+          "sha256": "abb401885401ca86fc0f66a59de2c467c99f400c38f387610ce1ef13bf0e7c5d",
+          "size": 1442744,
+          "bundles": [
+            "BLow.lv2"
+          ]
+        }
+      }
+    }
+  ]
+}

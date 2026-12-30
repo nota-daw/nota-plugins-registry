@@ -1,0 +1,35 @@
+{
+  "id": "noizier",
+  "name": "Noizier",
+  "developer": "Michael Hurst",
+  "description": "Simple noise generator.",
+  "repo": "https://github.com/MichaelHurst97/Noizier",
+  "license": "GPL-3.0",
+  "kind": "instrument",
+  "tags": [
+    "noise",
+    "generator"
+  ],
+  "provides": [
+    {
+      "format": "LV2",
+      "name": "Noizier",
+      "id": "www.yourcompany.com/plugins/Noizier"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.0",
+      "assets": {
+        "windows-x64": {
+          "url": "https://github.com/MichaelHurst97/Noizier/releases/download/Release/Noizier.lv2.zip",
+          "sha256": "a72c42bf89c6f4ad2384c8964105dd1440fa55b1cdde7ced7bf39209c94be37b",
+          "size": 1944394,
+          "bundles": [
+            "Noizier.lv2"
+          ]
+        }
+      }
+    }
+  ]
+}

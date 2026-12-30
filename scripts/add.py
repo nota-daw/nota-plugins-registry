@@ -375,6 +375,10 @@ def add_repo(repo: str, tag: str | None, worker: str, max_size: int, id_override
     meta = gh(f"repos/{repo}")
     asked, repo = repo, meta["full_name"]
     listed = existing_id(asked, repo)
+    if listed and not id_override:
+        fmt = reg.manifest_format(json.loads((reg.PLUGINS / f"{listed}.json").read_text(encoding="utf-8")))
+        if fmt != "VST3":
+            raise Skip(f"listed as {listed} ({fmt}): update it with add_format.py")
     parent = (meta.get("parent") or {}).get("full_name")
     if not listed and not id_override and parent and existing_id(parent):
         raise Skip(f"duplicate: fork of {parent}, listed as {existing_id(parent)}")

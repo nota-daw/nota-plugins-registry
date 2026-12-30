@@ -1,0 +1,34 @@
+{
+  "id": "dynation",
+  "name": "Dynation",
+  "developer": "vertver",
+  "description": "Dynamics and saturation processor with compression, clipping and bit crushing.",
+  "repo": "https://github.com/vertver/Dynation",
+  "license": "MIT",
+  "kind": "effect",
+  "tags": [
+    "compressor",
+    "distortion"
+  ],
+  "provides": [
+    {
+      "format": "VST2",
+      "name": "Dynation"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.3",
+      "assets": {
+        "windows-x64": {
+          "url": "https://github.com/vertver/Dynation/releases/download/1.3/dynation.zip",
+          "sha256": "65196e9f5dc5067d33280bccb28622c3e6095db624ab04c1aac052b8657f3691",
+          "size": 179446,
+          "bundles": [
+            "dynation.dll"
+          ]
+        }
+      }
+    }
+  ]
+}

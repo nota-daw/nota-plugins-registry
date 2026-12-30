@@ -1,0 +1,37 @@
+{
+  "id": "adlplug",
+  "name": "ADLplug",
+  "developer": "JP Cimalando",
+  "description": "FM synthesizer that emulates the Yamaha OPL3 sound chip.",
+  "repo": "https://github.com/jpcima/ADLplug",
+  "license": "BSL-1.0",
+  "kind": "instrument",
+  "tags": [
+    "synth",
+    "fm",
+    "opl3"
+  ],
+  "provides": [
+    {
+      "format": "LV2",
+      "name": "ADLplug",
+      "id": "https://github.com/jpcima/ADLplug"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.0.2",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/jpcima/ADLplug/releases/download/v1.0.2/adlplug_amd64.deb",
+          "sha256": "7e3f433f93f861f475e80d571e79ab0ada157590b276179d82f07797cb27d01b",
+          "size": 3822930,
+          "bundles": [
+            "usr/lib/lv2/ADLplug.lv2"
+          ]
+        }
+      }
+    }
+  ],
+  "assetPattern": "adlplug_*"
+}

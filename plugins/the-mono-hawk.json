@@ -1,0 +1,35 @@
+{
+  "id": "the-mono-hawk",
+  "name": "The Mono Hawk",
+  "developer": "NL Sounds",
+  "description": "Accurate chromatic tuner for guitar and bass, with a strobe view.",
+  "repo": "https://github.com/NiLace/TheMonoHawk",
+  "license": "AGPL-3.0",
+  "kind": "effect",
+  "tags": [
+    "tuner",
+    "guitar"
+  ],
+  "provides": [
+    {
+      "format": "LV2",
+      "name": "The Mono Hawk",
+      "id": "https://nylarea.com/lv2/themonohawk"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.2.2",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/NiLace/TheMonoHawk/releases/download/v0.2.2/TheMonoHawk-0.2.2-linux-x86_64.tar.gz",
+          "sha256": "eaac0b91a47be97d3ffbcf2a99bd61b3b31cd044f2b038d8f21a0cb01891c3a9",
+          "size": 1085196,
+          "bundles": [
+            "themonohawk.lv2"
+          ]
+        }
+      }
+    }
+  ]
+}

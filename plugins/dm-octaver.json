@@ -1,0 +1,51 @@
+{
+  "id": "dm-octaver",
+  "name": "dm-Octaver",
+  "developer": "Dave Mollen",
+  "description": "Harsh octave-down effect.",
+  "repo": "https://github.com/davemollen/dm-Octaver",
+  "license": "GPL-3.0",
+  "kind": "effect",
+  "tags": [
+    "octaver",
+    "pitch"
+  ],
+  "provides": [
+    {
+      "format": "LV2",
+      "name": "dm-Octaver",
+      "id": "https://github.com/davemollen/dm-Octaver"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.0.6",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/davemollen/dm-Octaver/releases/download/v0.0.6/dm-Octaver-ubuntu.zip",
+          "sha256": "1acfb97adf8eb64a22724c9149c823166d6d27d841eaf9d00b9999c72137ccf8",
+          "size": 923199,
+          "bundles": [
+            "dm-Octaver-moddesktop-lv2-ubuntu/dm-Octaver.lv2"
+          ]
+        },
+        "macos-universal": {
+          "url": "https://github.com/davemollen/dm-Octaver/releases/download/v0.0.6/dm-Octaver-macos.zip",
+          "sha256": "d043e22cfbea3096e8bbdca347528933d5cad8921ff83758c1b09a7ce8cad3a7",
+          "size": 1066421,
+          "bundles": [
+            "dm-Octaver-moddesktop-lv2-macos/dm-Octaver.lv2"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/davemollen/dm-Octaver/releases/download/v0.0.6/dm-Octaver-windows.zip",
+          "sha256": "c3e825652296b467ad21128c7bb74da8fceb23f4331816d4df4cd660ff844404",
+          "size": 808660,
+          "bundles": [
+            "dm-Octaver-moddesktop-lv2-windows/dm-Octaver.lv2"
+          ]
+        }
+      }
+    }
+  ]
+}

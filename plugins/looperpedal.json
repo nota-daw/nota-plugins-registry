@@ -1,0 +1,35 @@
+{
+  "id": "looperpedal",
+  "name": "LooperPedal",
+  "developer": "Rafael Bormann Chuede",
+  "description": "Looper that is controlled over MIDI.",
+  "repo": "https://github.com/rbmannchued/LooperPedal",
+  "license": "GPL-3.0",
+  "kind": "effect",
+  "tags": [
+    "looper",
+    "guitar"
+  ],
+  "provides": [
+    {
+      "format": "LV2",
+      "name": "LooperPedal",
+      "id": "urn:rafa:Looper"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/rbmannchued/LooperPedal/releases/download/v0.1.0/looper.lv2.tar.gz",
+          "sha256": "0f2f7c134e9387ade9f12c207ef4a04e2ded73a78f670e0c4e8816785e6f03a6",
+          "size": 13763,
+          "bundles": [
+            "looper.lv2"
+          ]
+        }
+      }
+    }
+  ]
+}

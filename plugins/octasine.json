@@ -1,0 +1,52 @@
+{
+  "id": "octasine",
+  "name": "OctaSine",
+  "developer": "Joakim Frostegård",
+  "description": "Four-operator frequency modulation synthesizer with flexible routing and LFOs.",
+  "homepage": "https://www.octasine.com/",
+  "repo": "https://github.com/greatest-ape/OctaSine",
+  "license": "AGPL-3.0",
+  "kind": "instrument",
+  "tags": [
+    "synth",
+    "fm"
+  ],
+  "provides": [
+    {
+      "format": "CLAP",
+      "name": "OctaSine",
+      "id": "OctaSine"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.9.1",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/greatest-ape/OctaSine/releases/download/v0.9.1/OctaSine-v0.9.1-Ubuntu-20_04.zip",
+          "sha256": "cfa2a955bffdb3537bf782b70c175f3ae2071aded2832b464b6b30e5161de173",
+          "size": 5760864,
+          "bundles": [
+            "OctaSine/CLAP/OctaSine v0.9.clap"
+          ]
+        },
+        "macos-universal": {
+          "url": "https://github.com/greatest-ape/OctaSine/releases/download/v0.9.1/OctaSine-v0.9.1-macOS.zip",
+          "sha256": "449f99fdb00febc8f716ccebbc74767ff73e268f3f7b27717478d1dfa1fea468",
+          "size": 10292979,
+          "bundles": [
+            "OctaSine/CLAP/OctaSine v0.9.clap"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/greatest-ape/OctaSine/releases/download/v0.9.1/OctaSine-v0.9.1-Windows.zip",
+          "sha256": "7ac928ddfe8f54a26c4264b95d3f1c4ccd047db106694bf5c722748662cb2d5f",
+          "size": 4624717,
+          "bundles": [
+            "OctaSine/CLAP/OctaSine v0.9.clap"
+          ]
+        }
+      }
+    }
+  ]
+}

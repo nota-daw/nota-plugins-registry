@@ -1,0 +1,35 @@
+{
+  "id": "stereoroute",
+  "name": "Stereo Routing",
+  "developer": "Robin Gareus",
+  "description": "Routes, swaps and mixes the left and right channels.",
+  "repo": "https://github.com/x42/stereoroute.lv2",
+  "license": "GPL-2.0",
+  "kind": "effect",
+  "tags": [
+    "utility",
+    "stereo"
+  ],
+  "provides": [
+    {
+      "format": "LV2",
+      "name": "Stereo Routing",
+      "id": "http://gareus.org/oss/lv2/stereoroute"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/x42/stereoroute.lv2/releases/download/v0.1.0/x42-stereoroute-v0.1.0-linux-x86_64.tar.gz",
+          "sha256": "3162b7603c066b30a8061629b7695d62160bd6f599a587f366d36e32b7a65937",
+          "size": 3382,
+          "bundles": [
+            "x42-stereoroute/stereoroute.lv2"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "nelly-gb",
+  "name": "Nelly GB",
+  "developer": "Thysbelon",
+  "description": "Synthesizer that emulates the Game Boy sound chip.",
+  "homepage": "https://thysbelon.github.io/Nelly-GB-synth/",
+  "repo": "https://github.com/Thysbelon/Nelly-GB-synth",
+  "license": "GPL-3.0",
+  "kind": "instrument",
+  "tags": [
+    "synth",
+    "chiptune",
+    "game-boy"
+  ],
+  "provides": [
+    {
+      "format": "CLAP",
+      "name": "Nelly GB",
+      "id": "Thysbelon.NellyGB"
+    }
+  ],
+  "versions": [
+    {
+      "version": "3.0.0",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/Thysbelon/Nelly-GB-synth/releases/download/v3.0.0/nellyGB-linux-x86.zip",
+          "sha256": "c4bed2d3b2dfad0d2ea19f352266a6a42bac3bc03aa3ac511d49b26df813f942",
+          "size": 147977,
+          "bundles": [
+            "nellyGB.clap"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/Thysbelon/Nelly-GB-synth/releases/download/v3.0.0/nellyGB-windows-x86.zip",
+          "sha256": "853d60ccad8db4b915b6bce6f494e88e3a5d8af4328d0234e09ed61af5feed86",
+          "size": 482727,
+          "bundles": [
+            "nellyGB.clap"
+          ]
+        }
+      }
+    }
+  ]
+}

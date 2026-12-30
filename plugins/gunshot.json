@@ -1,0 +1,50 @@
+{
+  "id": "gunshot",
+  "name": "gunshot",
+  "developer": "soerenbnoergaard",
+  "description": "Convolution reverb with high-pass and low-pass filters.",
+  "repo": "https://github.com/soerenbnoergaard/gunshot",
+  "license": "MIT",
+  "kind": "effect",
+  "tags": [
+    "reverb",
+    "convolution"
+  ],
+  "provides": [
+    {
+      "format": "VST2",
+      "name": "gunshot"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.0.2",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/soerenbnoergaard/gunshot/releases/download/v0.0.2/gunshot-v0.0.2.zip",
+          "sha256": "77a460172c2a46dfbac46e0f74b3700627db38cda81ba6db68bc31a67c0c94ff",
+          "size": 15204163,
+          "bundles": [
+            "linux/gunshot-vst.so"
+          ]
+        },
+        "macos-x64": {
+          "url": "https://github.com/soerenbnoergaard/gunshot/releases/download/v0.0.2/gunshot-v0.0.2.zip",
+          "sha256": "77a460172c2a46dfbac46e0f74b3700627db38cda81ba6db68bc31a67c0c94ff",
+          "size": 15204163,
+          "bundles": [
+            "macos/gunshot.vst"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/soerenbnoergaard/gunshot/releases/download/v0.0.2/gunshot-v0.0.2.zip",
+          "sha256": "77a460172c2a46dfbac46e0f74b3700627db38cda81ba6db68bc31a67c0c94ff",
+          "size": 15204163,
+          "bundles": [
+            "win64/gunshot-vst.dll"
+          ]
+        }
+      }
+    }
+  ]
+}

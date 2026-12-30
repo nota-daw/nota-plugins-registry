@@ -1,0 +1,47 @@
+{
+  "id": "opl3gm",
+  "name": "OPL3GM",
+  "developer": "datajake1999",
+  "description": "Three General MIDI synthesizers that emulate 1990s OPL3 sound card drivers.",
+  "repo": "https://github.com/datajake1999/OPL3GM_VSTi",
+  "license": "GPL-2.0",
+  "kind": "instrument",
+  "tags": [
+    "synth",
+    "fm",
+    "opl3",
+    "general-midi"
+  ],
+  "notes": "The Apogee and Doom versions need their instrument bank files, which are not included.",
+  "provides": [
+    {
+      "format": "VST2",
+      "name": "Apogee OPL3"
+    },
+    {
+      "format": "VST2",
+      "name": "Doom OPL3"
+    },
+    {
+      "format": "VST2",
+      "name": "Windows 9x OPL3"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.4.1",
+      "assets": {
+        "windows-x64": {
+          "url": "https://github.com/datajake1999/OPL3GM_VSTi/releases/download/1.4.1/OPL3GM_X64.zip",
+          "sha256": "e811af40e9ea2b1763bdc1e1bcce710c4bf9beb20d3dad44736efae42a8f7204",
+          "size": 334767,
+          "bundles": [
+            "OPL3Apogee_X64.dll",
+            "OPL3Doom_X64.dll",
+            "OPL3W9x_X64.dll"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "bvibratr",
+  "name": "B.Vibratr",
+  "developer": "sjaehn",
+  "description": "Flavoured vibrato that is played as an instrument.",
+  "repo": "https://github.com/sjaehn/BVibratr",
+  "license": "GPL-3.0",
+  "kind": "instrument",
+  "tags": [
+    "vibrato",
+    "modulation"
+  ],
+  "notes": "On Linux it needs the libsndfile system library.",
+  "provides": [
+    {
+      "format": "LV2",
+      "name": "B.Vibratr",
+      "id": "https://www.jahnichen.de/plugins/lv2/BVibratr"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.2.0",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/sjaehn/BVibratr/releases/download/v1.2.0/bvibratr-1.2.0-ubuntu24.04-amd64.tar.gz",
+          "sha256": "b0096da1b5acf76b1bb5193545e320cda99b21a96c4f69b49af9baeaef61ac6d",
+          "size": 667661,
+          "bundles": [
+            "BVibratr.lv2"
+          ]
+        }
+      }
+    }
+  ]
+}

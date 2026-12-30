@@ -1,0 +1,34 @@
+{
+  "id": "spectrum-analyzer",
+  "name": "Spectrum Analyzer",
+  "developer": "seven-phases",
+  "description": "Real-time spectrum analyzer.",
+  "repo": "https://github.com/seven-phases/spectrum-analyzer",
+  "license": "MIT",
+  "kind": "effect",
+  "tags": [
+    "analyzer",
+    "spectrum"
+  ],
+  "provides": [
+    {
+      "format": "VST2",
+      "name": "Spectrum Analyzer"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.09",
+      "assets": {
+        "windows-x64": {
+          "url": "https://github.com/seven-phases/spectrum-analyzer/releases/download/v1.09/sph.analyzer.zip",
+          "sha256": "798c20ea435b70ab152e7cfa65b920c52de257dbc0f5b5e89597fdace2cda95a",
+          "size": 96996,
+          "bundles": [
+            "x64/Spectrum Analyzer.dll"
+          ]
+        }
+      }
+    }
+  ]
+}

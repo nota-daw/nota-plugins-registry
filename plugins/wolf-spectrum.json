@@ -1,0 +1,42 @@
+{
+  "id": "wolf-spectrum",
+  "name": "Wolf Spectrum",
+  "developer": "Wolf Plugins",
+  "description": "Real-time 2D spectrogram.",
+  "repo": "https://github.com/wolf-plugins/wolf-spectrum",
+  "license": "GPL-3.0",
+  "kind": "effect",
+  "tags": [
+    "analyzer",
+    "spectrogram"
+  ],
+  "provides": [
+    {
+      "format": "VST2",
+      "name": "Wolf Spectrum"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/wolf-plugins/wolf-spectrum/releases/download/v1.0.0/wolf-spectrum-v1.0.0-linux-vst2.tar.gz",
+          "sha256": "858c16bf594ace122cee1854024fb8719c232f593d3ecf3dccee72f22c0b2a08",
+          "size": 491519,
+          "bundles": [
+            "wolf-spectrum-vst.so"
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/wolf-plugins/wolf-spectrum/releases/download/v1.0.0/wolf-spectrum-v1.0.0-windows-vst2.zip",
+          "sha256": "7728372c985c4cb0019f5000858d9486a0444f70fed3c44cac724c05db19c94d",
+          "size": 853466,
+          "bundles": [
+            "wolf-spectrum-vst.dll"
+          ]
+        }
+      }
+    }
+  ]
+}

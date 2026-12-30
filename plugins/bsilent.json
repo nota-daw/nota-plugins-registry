@@ -1,0 +1,35 @@
+{
+  "id": "bsilent",
+  "name": "B.Silent",
+  "developer": "sjaehn",
+  "description": "Plays silence: mutes the audio while a MIDI note is held.",
+  "repo": "https://github.com/sjaehn/BSilent",
+  "license": "GPL-3.0",
+  "kind": "instrument",
+  "tags": [
+    "utility",
+    "midi"
+  ],
+  "provides": [
+    {
+      "format": "LV2",
+      "name": "B.Silent",
+      "id": "https://www.jahnichen.de/plugins/lv2/BSilent"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.4.23",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/sjaehn/BSilent/releases/download/1.4.23/BSilent-1.4.23-linux-amd64.lv2.tar.xz",
+          "sha256": "c8137caa1d21a4f29b75ed037a4b988a75af40b41fcff29b10878985b6683ef8",
+          "size": 454188,
+          "bundles": [
+            "BSilent.lv2"
+          ]
+        }
+      }
+    }
+  ]
+}
